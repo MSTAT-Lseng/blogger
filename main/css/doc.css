@@ -1,0 +1,16 @@
+.doc_main_selector { margin: auto; padding: 25px; max-width: 65pc }
+.doc_main_selector a:hover { text-decoration: none!important }
+.doc_main_selector h2 { padding-bottom: 0px }
+.doc_item_base { display: inline-block; padding: 10px; width: 250px; height: 40px; border-radius: 7.5px; color: #fff; font-size: 18px; line-height: 1.25em; margin-right: 10px; margin-top: 10px }
+.doc_item_base span { display: block; font-size: 9pt }
+.doc_user_item { background: #2196f3; background-image: url("<?php echo site_url; ?>main/img/document/user_item.png"); background-size: 100% 100% }
+.doc_forum_item { background: #ff9800; background-image: url("<?php echo site_url; ?>main/img/document/forum_item.png"); background-size: 100% 100% }
+.doc_vbaike_item { background: #7e57c2; background-image: url("<?php echo site_url; ?>main/img/document/vbaike_item.png"); background-size: 100% 100% }
+.doc_topic_item { background: #ef5350; background-image: url("<?php echo site_url; ?>main/img/document/topic_item.png"); background-size: 100% 100% }
+
+.doc_info_frame { margin: auto; padding: 25px; max-width: 60pc; color: #555 }
+.doc_info_frame h2 { color: #353535 }
+.doc_info_frame h3 { color: #454545; font-weight: 700; font-size: 15px }
+.doc_info_frame img { max-width: 100%; border: 1px solid #d3d3d3; border-radius: 5px }
+
+.main_doc_index { margin-top: 15px; width: 100%; max-width: 420px; border-radius: 5px }

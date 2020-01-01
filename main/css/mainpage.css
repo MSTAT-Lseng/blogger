@@ -1,0 +1,65 @@
+.mainbanner { background: #f2f2f2; box-shadow: inset 0 -2px 2px rgba(0,0,0,.05) }
+.mainbanner_content { margin: auto; padding: 20px 15px; max-width: 75pc }
+.mainbanner_hello { margin: 0; font-weight: 700; font-size: 20px; white-space: nowrap; text-overflow: ellipsis; overflow: hidden }
+.mainbanner_hello a { font-weight: 400 }
+.mainbanner_left { float: left }
+.mainbanner_right { float: right }
+.mainbanner_infocontent { padding-top: 20px }
+.mainbanner_calendar_frame { float: left; border: 1px solid #d8615d; border-radius: 5px; background: #fff }
+.mainbanner_calendar_header { padding: 7px 10px; border-radius: 2.5px 2.5px 0 0; background: #d8615d }
+.mainbanner_calendar_body { padding: 15px 25px; color: #757575; text-align: center }
+#mainbanner_calendar_week { margin-left: 10px }
+#mainbanner_calendar_day { margin: 0; padding: 25px 0; color: #d8615d; text-align: center; font-size: 40px }
+#mainbanner_welcome_slogan { margin: 0; font-size: 11px; transform: scale(.875) }
+#mainbanner_calendar_left,#mainbanner_calendar_right { float: left; padding: 4px; border-radius: 999px; background: #fff }
+#mainbanner_calendar_right { float: right!important }
+.mainbanner_site_simpleinfo { float: left; padding: 0 40px; color: #656565 }
+#mainbanner_welcome_title { margin: 0; color: #555; font-weight: 700; font-size: 15px }
+#mainbanner_simpleinfo1 { color: green }
+#mainbanner_simpleinfo2 { color: red }
+#mainbanner_simpleinfo3 { color: #f57c00 }
+#mainbanner_simpleinfo4 { color: #00f }
+#mainbanner_simpleinfo5 { color: #546e7a }
+#mainbanner_simpleinfo { padding-left: 30px }
+
+@media (max-width:1005px) {
+ .mainbanner_site_simpleinfo { padding: 0 25px }
+}
+
+@media (max-width:640px) {
+ .mainbanner_left { display: none }
+ .mainbanner_right { float: unset; margin: auto; width: 290px }
+ .mainfocus_right { margin-top: 25px }
+ .mainfocus_left,.mainfocus_right { clear: both; width: 100%!important }
+}
+
+.mainfocus { margin: auto; padding: 20px 15px; max-width: 75pc }
+.mainfocus_left { float: left; width: 70% }
+.mainfocus_left h2,.mainfocus_right h3 { color: #555 }
+.mainfocus_right { float: left; width: 30% }
+.mainfocus_bigitem { float: left; margin-right: 10px; margin-bottom: 10px; width: 75pt }
+.mainfocus_bigitem img { width: 75pt; height: 75pt; border: 1px solid #d5d5d5; border-radius: 5px; box-shadow: 0 0 3px #eee }
+.mainfocus_bigitem img:hover { border: 1px solid #c9c9c9 }
+.mainfocus_bigitem_box { margin-top: 10px }
+.mainfocus_title_margin { margin-top: 25px }
+
+#mainbanner_controller_ul { padding: 0; list-style: none }
+#mainbanner_controller_ul li { float: left; padding: 0 22.5px; text-align: center }
+#mainbanner_controller_ul li a { color: #656565 }
+#mainbanner_controller_ul li img { width: 75px; height: 75px }
+#mainbanner_controller_ul li span { display: block; margin-top: 10px; color: #555; font-size: 13px }
+#mainbanner_extra_controller { width: 285px }
+#mainbanner_extra_controller ul { padding: 0; list-style: none }
+#mainbanner_extra_controller ul li { margin-bottom: 7.5px; padding: 6.25px 10px; border: 1px solid #d0d0d0; border-radius: 6.25px; background: #fbfbfb; box-shadow: 0 1px 1px #f8f8f8 }
+
+.mainfocus_grey { color: #656565 }
+.mainfocus_new_user { padding: 0; list-style: none }
+.mainfocus_new_user li { padding: 10px 0; border-top: 1px dashed #cfcfcf }
+.mainfocus_new_user li .x_left img { width: 40px; height: 40px; border: 1px solid #d0d0d0; border-radius: 5px }
+.mainfocus_new_user li .x_left { display: inline-block; margin-right: 10px; vertical-align: top }
+.mainfocus_new_user li .x_right { display: inline-block }
+.mainfocus_new_user li .x_right h3 { overflow: hidden; margin: 0; margin-bottom: 5px; width: 15em; color: #404040; text-overflow: ellipsis; white-space: nowrap }
+.mainfocus_new_user li .x_right span { color: #555 }
+.mainfocus_hr { border-top: 1px dashed #ccc }
+.mainfocus_new_user li a:hover { text-decoration: none }
+.mainfocus_new_user li .x_right h3:hover { color: #0084b4; text-decoration: underline }

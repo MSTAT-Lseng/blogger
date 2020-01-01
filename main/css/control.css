@@ -1,0 +1,21 @@
+.control_frame { margin: auto; padding: 25px; max-width: 65pc }
+.control_frame .x_nomargin { margin: 0 }
+.control_type_selector { margin: 0; padding: 0; list-style: none }
+.control_type_selector li { padding: 15px 0; padding-left: 20px; border-bottom: 1px solid #ccc; background-image: url("<?php echo site_url ?>main/img/arrow_right_grey.png"); background-position: left center; background-size: 6px 10px; background-repeat: no-repeat; font-size: 15px }
+.control_type_selector a { color: #454545!important }
+
+.control_uid_selector { padding-top: 20px; font-size: 14px }
+.control_uid_selector input[type=text] { display: inline-block; margin-bottom: 10px; padding: 7.5px; width: 60%; border: 1px solid #ccc; border-radius: 5px; box-shadow: inset 0 1px 3px rgba(0,0,0,.1); color: #353535 }
+.control_uid_selector input[type=text]:focus { outline: 0 }
+.control_uid_selector input[type=submit] { display: block; margin-left: 70px; padding: 3px 15px; border: 1px solid #48a2c3; border-radius: 5px; background: #4eb1d4; color: #fff; font-weight: 700; font-size: 13px; cursor: pointer; -webkit-transition: none; -moz-transition: none; -o-transition: none; -webkit-appearance: none; -ms-transition: none }
+
+.control_user_controller { display: inline-block }
+.control_frame .x_margintop { margin-top: 25px }
+.control_user_input_controller { padding-bottom: 7.5px }
+.control_user_input_controller input[type=text] { padding: 3.5px; border: 1px solid #ccc; border-radius: 3.5px }
+.control_user_input_controller input[type=text]:focus { outline: 0; border: 1px solid #bbb }
+
+.control_thread_list_ui { margin: 0; padding: 0; border-top: 1px dashed #ccc; list-style: none }
+.control_thread_list_ui li { padding: 5px 0; border-bottom: 1px dashed #ccc }
+.control_thread_list_ui li .x_left { float: left; width: 60% }
+.control_thread_list_ui li .x_right { float: left; margin-left: 10px; width: 35% }

@@ -1,0 +1,54 @@
+<?php
+require 'config.php';
+require 'main/php/base.php';
+header('content-type: text/html; charset=utf-8');
+$can_config = false; // 请注意：请在需要开始配置之前将此值修改为 true，配置完毕后修改为 false，防止被其他人配置。
+
+if ($can_config) {
+    // 新建数据表
+    // 主站主页的聚焦区域数据存储
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_mainfocus`( `type` TINYTEXT NOT NULL, `title` TEXT NOT NULL, `img` TEXT NOT NULL, `link` TEXT NOT NULL, `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, `id` INT UNSIGNED NOT NULL AUTO_INCREMENT, PRIMARY KEY(id) ) ENGINE = MyISAM COMMENT = '主站聚焦模块数据';");
+    // 用户系统数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_user`( `uid` INT UNSIGNED NOT NULL AUTO_INCREMENT, `name` TINYTEXT NOT NULL, `password` TINYTEXT NOT NULL, `mail` TINYTEXT NOT NULL, `avatar` TEXT NOT NULL, `sign` TEXT NOT NULL, `level` INT NOT NULL DEFAULT '1',
+      `sex` INT NOT NULL DEFAULT '0', `qq` TINYTEXT NOT NULL, `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, `locked` INT NOT NULL DEFAULT '1', PRIMARY KEY(uid) ) ENGINE = InnoDB COMMENT = '用户系统数据';");
+    // 用户找回密码系统数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_userforget`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT, `key` TINYTEXT NOT NULL, `mail` TINYTEXT NOT NULL, PRIMARY KEY(id) ) ENGINE = InnoDB COMMENT = '用户找回密码数据';");
+    // 用户关注系统数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_usercollect`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT, `collect_uid` INT NOT NULL, `uid` INT NOT NULL, `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, PRIMARY KEY(id) ) ENGINE = InnoDB COMMENT = '用户关注系统表';");
+    // 用户站内邮件系统数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_usermail`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '邮件ID', `send_uid` INT NOT NULL COMMENT '发送UID', `uid` INT NOT NULL COMMENT '接收UID', `title` TINYTEXT NOT NULL COMMENT '标题', `content` TEXT NOT NULL COMMENT '内容',
+      `read` INT NOT NULL DEFAULT '0' COMMENT '已读状态', `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '提交时间', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '用户站内邮件系统数据表';");
+    // 社区帖子信息表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_forum`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '帖子的ID', `uid` INT NOT NULL COMMENT '发帖用户的UID', `title` TINYTEXT NOT NULL COMMENT '帖子标题', `content` MEDIUMTEXT NOT NULL COMMENT '帖子内容', `rank` INT NOT NULL COMMENT '帖子推荐等级',
+      `ctime` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP COMMENT '帖子创建时间', `locked` INT NOT NULL DEFAULT '0' COMMENT '是否被锁定', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '社区帖子信息表';");
+    // 社区回复数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_forum_reply`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '回复ID', `tid` INT NOT NULL COMMENT '帖子TID', `uid` INT NOT NULL COMMENT '用户UID', `rid` INT NOT NULL COMMENT '父级回复ID', `content` TEXT NOT NULL COMMENT '回复内容',
+      `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '回复时间', `locked` INT NOT NULL DEFAULT '0' COMMENT '是否被锁定', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '论坛回复系统数据表';");
+    // 用户收藏系统数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_collect`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '收藏ID', `uid` INT NOT NULL COMMENT '用户UID', `type` TINYTEXT NOT NULL COMMENT '收藏类型', `info` TINYTEXT NOT NULL COMMENT '收藏信息', `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '收藏时间',
+      `locked` INT NOT NULL DEFAULT '0' COMMENT '是否锁定', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '用户收藏系统';");
+    // 举报系统数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_complaint`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '举报ID', `type` TINYTEXT NOT NULL COMMENT '举报类型', `info` TINYTEXT NOT NULL COMMENT '举报内容', `ctime` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP COMMENT '举报提交时间', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '举报系统';");
+    // 话题订阅数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_topic`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '话题ID', `uid` INT NOT NULL COMMENT '用户UID', `name` TINYTEXT NOT NULL COMMENT '话题订阅名称', `avatar` TINYTEXT NOT NULL COMMENT '话题图片链接', `sign` TINYTEXT NOT NULL COMMENT '话题订阅简介', `type` INT NOT NULL COMMENT '话题订阅类型',
+      `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '话题创建时间', `locked` INT NOT NULL DEFAULT '0' COMMENT '话题锁定状态', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '话题订阅数据表';");
+    // 话题订阅条目数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_topic_item`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '条目ID', `hid` INT NOT NULL COMMENT '绑定的话题HID', `item` TEXT NOT NULL COMMENT '条目内容', `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间', `locked` INT NOT NULL DEFAULT '0' COMMENT '是否锁定',
+      PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '话题条目数据表';");
+    // 微百科数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_vbaike`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '条目ID', `uid` INT NOT NULL COMMENT '创建者UID', `name` TINYTEXT NOT NULL COMMENT '条目名称', `avatar` TINYTEXT NOT NULL COMMENT '条目头像链接', `type` INT NOT NULL COMMENT '条目类型', `prop` TEXT NOT NULL COMMENT '条目属性',
+      `content` TEXT NOT NULL COMMENT '条目内容', `link` TEXT NOT NULL COMMENT '条目拓展链接', `cert` INT NOT NULL DEFAULT '0' COMMENT '条目认证',
+      `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '条目创建时间', `locked` INT NOT NULL DEFAULT '0' COMMENT '是否锁定', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '微百科数据表';");
+
+    // 插入初始数据
+    // 主站主页的聚焦区域数据存储
+    $sql_default_main_focus_data = "INSERT INTO `$base_sql->table_mainfocus` (`type`, `title`, `img`, `link`, `ctime`, `id`) VALUES ('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL),
+    ('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL),('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL),
+    ('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL),
+    ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL)";
+    $sql->query($sql_default_main_focus_data);
+    $sql->query("INSERT INTO `$base_sql->table_mainfocus`( `type`, `title`, `img`, `link`, `ctime`, `id` ) VALUES( 'topic_recommend', '未设定', '../main/img/topic_default.png', '#', CURRENT_TIMESTAMP, NULL )");
+    echo "<small>初次配置数据库动作已经执行。</small>";
+} else {
+    echo "<small>配置约束未解除。</small>";
+}

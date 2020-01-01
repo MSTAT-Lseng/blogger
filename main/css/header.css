@@ -1,0 +1,43 @@
+.header { height: 50px; border-bottom: 1px solid #00b0f0; background-color: #00bfff; background-image: linear-gradient(#87cffa,#00bfff) }
+.headerbox { margin: auto; width: 100%; max-width: 1250px }
+.headerlogo { float: left; display: block; margin: 0 5px; width: 125px; height: 50px; background: transparent url(<?php echo site_url.'main/img/logo.png'; ?>) left 50% no-repeat; color: #fff; text-indent: -9999px }
+.headeritembox { float: left }
+.headeritem li { float: left; margin-right: 15px; color: #fff; list-style: none; font-size: 14px; line-height: 25px }
+.headeritem a { color: #fff }
+.headeritem a:hover { text-decoration: none }
+.header-toggle,.headeritemselect { margin-top: -2.5px; padding: 5px 15px; border-radius: 999px; background: #fff; font-weight: 700; line-height: 20px!important }
+.headeritemselect a { color: #00b0f0 }
+.header-toggle { display: none; padding: 7.5px 15px; color: #00b0f0; font-size: 14px; line-height: 47.5px!important; cursor: pointer; user-select: none }
+.headersearch_box { margin-right: 25px; float: right; margin-top: 10px; padding: 5px 10px; border: 1px solid #ccc; border-radius: 999px; background: #fff }
+.headersearch { width: 8em; border: 0 }
+.headersearch:focus { outline: 0 }
+.header_submitsearch { display: inline-block; width: 20px; height: 20px; border: 0; background: transparent url(<?php echo site_url; ?>main/img/search.png); text-indent: -9999px; font-size: 9pt; cursor: pointer }
+.header_submitsearch:focus { outline: 0 }
+
+@media (max-width:640px) {
+ #headeritem-main { position: absolute; top: 99px; left: 0; z-index: 98; display: none; padding: 0; padding-top: 20px; min-width: 100%; border-bottom: 1px solid #00b0f0; background: #00bfff; opacity: 1 }
+ #headeritem-main li { clear: both; padding: 0; width: 100%; text-align: center}
+ .headerbox { width: 100% }
+ .headeritem-hr { display: none }
+ .headeritem a { display: block; padding: 10px 0; width: 100% }
+ .headeritemselect { border-radius: 0 }
+ .header-toggle { display: inline }
+ .headersearch_box { position: absolute; top: 51px; z-index: 99; clear: both; display: none; margin: 0; padding: 0; padding: 15px 0; width: 100%; height: 40px; border: 0; border-bottom: 1px solid #00b0f0; border-radius: 0; background: #00bfff }
+ .headersearch_box_mobile { margin: 0 15px; padding: 10px 15px; border: 1px solid #ccc; border-radius: 9999px; background: #fff }
+ .headersearch { width: 95% }
+}
+@media (max-width:530px) { .headersearch { width: 90% } }
+@media (max-width:300px) { .headersearch { width: 80% } }
+@media (max-width:180px) { .header_submitsearch { display: none } }
+
+.headeruser_box { float: right; margin-right: 15px; line-height: 50px; user-select: none }
+.headeruser_box a { margin-right: 5px; color: #fff; user-select: auto }
+
+.header_userframe img { width: 30px; height: 30px; border-radius: 3.5px; background: #fff; box-shadow: 0 0 3px #9e9e9e }
+.header_userframe { display: inline-block; margin-top: 9px; width: 30px; height: 30px }
+
+#headerbox_user_popmenu_frame { position: absolute; top: 40px; z-index: 1000; display: none; margin-left: -90pt; width: 150px; border-top: 1px solid #ddd; border-radius: 5px; background: hsla(0,0%,100%,.9); box-shadow: 0 2px 3px #bdbdbd; line-height: 2em; backdrop-filter: blur(5px); background: rgba(254, 254, 254, 0.9) }
+#headerbox_user_popmenu_frame ul { margin: 0; padding: 0; list-style: none }
+#headerbox_user_popmenu_frame ul li { padding: 4px 15px }
+#headerbox_user_popmenu_frame ul li a { display: block; color: #0084b4 }
+#headerbox_user_popmenu_frame ul .x_hr { border-bottom: 1px solid #dfdfdf }

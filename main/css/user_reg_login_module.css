@@ -1,0 +1,82 @@
+.user_register_module { margin: auto; padding: 15px 15px 35px 15px; max-width: 75pc }
+#user_register_left { float: left; width: 35% }
+#user_register_right { float: left; width: 65% }
+.user_register_module span { color: #555 }
+.user_register_body { margin-top: 15px; padding: 15px; border: 1px solid #ccc; border-radius: 8.5px; background: #fff; font-size: 13px }
+.user_register_frame { background: #f9f9f9 }
+.user_register_body_hr { margin: 12.5px 0; width: 85%; height: 1px; background: #ccc }
+.user_register_body label { color: #606060; cursor: text }
+.user_register_body input { width: 250px; border: 0 }
+.user_register_em { display: inline-block; width: 1em }
+.user_register_body input:focus { outline: 0 }
+.user_register_body input[type=submit] { margin-left: 15px; padding: 7.5px 25px; width: auto; border-radius: 5px; background: #00bfff; color: #fff; cursor: pointer }
+.user_register_submit { margin-top: 10px; text-align: right }
+#user_register_finish_hint { font-size: 9pt }
+.user_register_info_bottom { margin-top: 25px }
+.user_register_info_bottom span { color: #656565 }
+#user_register_right_frame { margin-top: 15px; padding-left: 25px }
+.user_register_5hr { padding-top: 5px }
+.user_register_25hr { padding-top: 25px }
+
+@media (max-width:1000px) { .user_register_body input { width: 200px } }
+
+@media (max-width:640px) {
+ .user_register_module { padding: 15px 25px 35px }
+ #user_register_left { clear: both; width: 395px }
+ #user_register_right { clear: both; width: 90% }
+ #user_register_right_frame { padding: 0 }
+}
+
+@media (max-width:550px) { #user_register_left { width: 350px } }
+@media (max-width:460px) { #user_register_finish_hint { display: none } }
+@media (max-width:450px) { .user_register_body input { width: 75pt } #user_register_left { width: 90% } }
+@media (max-width:400px) { #user_register_left { width: 95% } }
+
+.user_register_finished_frame { margin: auto; padding: 25px; max-width: 75pc }
+.user_register_finished_frame span { color: #606060 }
+.user_register_finished_frame h2 { font-size: 20px }
+.user_register_finished_frame button { padding: 7.5px 25px; border: 0; border-radius: 5px; background: #00bfff; color: #fff; cursor: pointer }
+.user_register_finished_loginhr { margin-top: 25px }
+
+@media (max-width:640px) { .user_register_finished_frame { padding-right: 35px; padding-left: 35px } }
+
+.user_login_module { margin: auto; padding: 50px 15px 35px; max-width: 55pc }
+.user_login_module h1 { color: #607d8b }
+.user_login_left { float: left; width: 55%; border-right: 1px solid #ccc }
+.user_login_right { float: left; width: 40% }
+.user_login_frame { margin-top: 25px; padding: 25px; border: 1px solid #cfcfcf; border-radius: 7.5px; box-shadow: 0 0 0 2px rgba(0,0,0,.05) }
+.user_login_frame label { display: block; margin-top: 20px; margin-bottom: 7.5px; color: #656565; font-size: 14px; cursor: text }
+.user_login_frame span { color: #858585; font-size: 13px }
+.user_login_frame input { display: block; padding: 7.5px; width: 80%; border: 1px solid #ccc; border-radius: 5px; box-shadow: inset 0 1px 3px rgba(0,0,0,.1) }
+.user_login_frame input:focus { outline: 0 }
+.user_login_frame input[type=submit] { margin-top: 15px; margin-bottom: 15px; padding: 7.5px 25px; width: auto; border: 0; border-radius: 5px; background: #00bfff; color: #fff; cursor: pointer }
+.user_login_frame input[type=checkbox] { display: inline-block; width: auto; cursor: pointer }
+.user_login_module_hr { padding-top: 30px }
+.user_login_right_frame { padding-left: 25px }
+.user_login_right_frame b { color: #404040; font-size: 15px }
+.user_login_right_frame ul { margin-top: 10px; padding-left: 20px; color: #505050; font-size: 13px }
+.user_login_right_frame span { display: block; margin-top: 25px; font-size: 9pt }
+@media (max-width:570px) {
+ .user_login_left { clear: both; display: block; width: 100%; border-right: 0 }
+ .user_login_frame input { width: 90% }
+ .user_login_module { padding-top: 25px }
+ .user_login_right_frame { padding-left: 0 }
+ .user_login_right { clear: both; display: block; margin-top: 10px; padding-top: 20px; width: 100%; border-top: 1px solid #ccc }
+}
+
+.user_forget_main { margin: auto; padding: 25px; max-width: 70pc }
+.user_forget_main p { margin: 0; color: #505050 }
+.user_forget_main label { display: block; margin-top: 25px; color: #606060; font-size: 14px; cursor: text }
+.user_forget_main input[type=text] { display: inline-block; margin-top: 10px; padding: 7.5px; width: 40%; border: 1px solid #ccc; border-radius: 5px; box-shadow: inset 0 1px 3px rgba(0,0,0,.1) }
+.user_forget_main input:focus { outline: 0 }
+.user_forget_main input[type=submit] { margin-left: 10px; padding: 7.5px 25px; width: auto; border: 0; border-radius: 5px; background: #00bfff; color: #fff; cursor: pointer }
+.user_forget_main span { display: inline-block; margin-top: 20px; color: #606060 }
+@media (max-width:640px) { .user_forget_main input[type=text] { width: 55% } }
+
+.user_forget_send_frame { margin: auto; padding: 25px; max-width: 70pc }
+.user_forget_send_frame h2 { padding-bottom: 0 }
+.user_forget_send_frame p { margin-top: 10px; color: #606060; font-size: 13px }
+@media (max-width:425px) {
+ .user_forget_send_frame p { font-size: 9pt }
+ .user_forget_panel_input { width: 70%!important }
+}

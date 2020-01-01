@@ -1,0 +1,15 @@
+.footer { margin-top: 25px; padding: 15px; border-top: 1px solid #d8d8d8; border-bottom: 1px solid #d8d8d8; background: #eee }
+.footer_content { margin: auto; max-width: 75pc }
+.footer_hr { margin: 10px 0; width: 60%; height: 1px; background: #d8d8d8 }
+.footer_content span { color: #454545 }
+.footer_content a { color: #656565 }
+#footer_copyright { color: #353535 }
+#footer_info { margin-top: 20px }
+#footer_link span { color: #505050 }
+
+@media (max-width:640px) {
+ #footer_more { display: none }
+ .footer { padding: 15px 25px }
+ .footer_hr { width: 75% }
+ #footer_link { margin-bottom: 20px }
+}

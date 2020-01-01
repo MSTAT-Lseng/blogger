@@ -1,0 +1,49 @@
+<?php
+
+// 是否展示运行时错误
+$v_error_reporting = false;
+
+// name 定义
+define('site_name_cn', '萌新 Blogger');
+define('site_name_en', 'MX Blogger');
+
+// url 定义
+define('site_url', 'http://127.0.0.1/htdocs/blogger/'); // 请按照需要修改此配置
+define('vbaike_url', site_url . 'vbaike/');
+define('forum_url', site_url . 'forum/');
+define('topic_url', site_url . 'topic/');
+define('talkgroup_url', site_url . 'tgroup/');
+define('wangzhong_url', 'http://example.com'); // 请按照需要修改此配置
+define('about_url', site_url . 'about');
+define('feedback_url', site_url . 'feedback');
+
+// version 定义
+define('app_version_code', '100');
+define('app_version_name', 'v1.0.0');
+define('app_version_type', 'stable');
+
+// copyright 定义
+define('copyright', '© 2019-2020 MSTAT / 过气萌新 / Blogger-PROJECT, some rights reserved.');
+
+// 联系方式定义
+define('contact_qq', 'YOUR_QQ_NUMBER');
+define('contact_mail', 'user@example.com');
+
+// mysql 定义
+define('sql_server', 'localhost:3306'); // 请按照需要修改此配置
+define('sql_user', 'root'); // 请按照需要修改此配置
+define('sql_pwd', 'REPLACE_WITH_YOUR_DB_PASSWORD'); // 请按照需要修改此配置
+define('sql_name', 'blogger'); // 请按照需要修改此配置
+
+$GLOBALS['sql'] = mysqli_connect(sql_server, sql_user, sql_pwd, sql_name);
+
+// email定义
+define('mail_smtp', 'smtp.163.com');
+define('mail_user', 'admin@example.com');
+define('mail_pwd', 'REPLACE_WITH_YOUR_SMTP_AUTH_CODE');
+define('mail_protocol', 'ssl');
+define('mail_port', 465);
+
+if (!$v_error_reporting) {
+  error_reporting(0);
+}
