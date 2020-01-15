@@ -2,20 +2,23 @@
 
 // 是否展示运行时错误
 $v_error_reporting = false;
+// 是否进行域名校验
+$v_domain_checker = false;
 
 // name 定义
 define('site_name_cn', '萌新 Blogger');
 define('site_name_en', 'MX Blogger');
 
 // url 定义
+define('site_domain', '127.0.0.1');
 define('site_url', 'http://127.0.0.1/htdocs/blogger/'); // 请按照需要修改此配置
 define('vbaike_url', site_url . 'vbaike/');
 define('forum_url', site_url . 'forum/');
 define('topic_url', site_url . 'topic/');
 define('talkgroup_url', site_url . 'tgroup/');
 define('wangzhong_url', 'http://example.com'); // 请按照需要修改此配置
-define('about_url', site_url . 'about');
-define('feedback_url', site_url . 'feedback');
+define('about_url', site_url . 'about/');
+define('feedback_url', site_url . 'feedback/');
 
 // version 定义
 define('app_version_code', '100');
