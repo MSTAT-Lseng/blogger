@@ -21,9 +21,10 @@ define('about_url', site_url . 'about/');
 define('feedback_url', site_url . 'feedback/');
 
 // version 定义
-define('app_version_code', '100');
-define('app_version_name', 'v1.0.0');
+define('app_version_code', '101');
+define('app_version_name', 'v1.0.1');
 define('app_version_type', 'stable');
+define('rating_management_version', 'v1.0.0');
 
 // copyright 定义
 define('copyright', '© 2019-2020 MSTAT / 过气萌新 / Blogger-PROJECT, some rights reserved.');
@@ -31,6 +32,7 @@ define('copyright', '© 2019-2020 MSTAT / 过气萌新 / Blogger-PROJECT, some r
 // 联系方式定义
 define('contact_qq', 'YOUR_QQ_NUMBER');
 define('contact_mail', 'user@example.com');
+define('contact_mail_private', 'user@example.com');
 
 // mysql 定义
 define('sql_server', 'localhost:3306'); // 请按照需要修改此配置
