@@ -35,6 +35,7 @@ if ($base_user->islogin()) {
             $base->requireHtmlFrame($html, true, true);
         }
     } else {
+        @(require '../../main/html/plugin/editor_extra_frame.php');
         @(require '../../main/html/forum/create_thread.php');
         $base->requireHtmlFrame($html, true, true);
     }

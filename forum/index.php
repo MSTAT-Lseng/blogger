@@ -29,6 +29,8 @@ if (isset($_GET['tid'])) {
             $html .= (new failedModule())->create('提示', '呜呜呜... 帖子被锁定无法查看');
             $base->requireHtmlFrame($html, true, true);
         } else {
+            @(require '../main/html/plugin/editor_extra_frame.php');
+            @(require '../main/html/plugin/share_view.php');
             @(require '../main/html/forum/view_thread.php');
             $base->requireHtmlFrame($html, true, true);
         }
