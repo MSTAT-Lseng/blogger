@@ -53,13 +53,20 @@
 #mainbanner_extra_controller ul li { margin-bottom: 7.5px; padding: 6.25px 10px; border: 1px solid #d0d0d0; border-radius: 6.25px; background: #fbfbfb; box-shadow: 0 1px 1px #f8f8f8 }
 
 .mainfocus_grey { color: #656565 }
-.mainfocus_new_user { padding: 0; list-style: none }
+.mainfocus_new_user { padding: 0; list-style: none; margin: 0 }
 .mainfocus_new_user li { padding: 10px 0; border-top: 1px dashed #cfcfcf }
-.mainfocus_new_user li .x_left img { width: 40px; height: 40px; border: 1px solid #d0d0d0; border-radius: 5px }
-.mainfocus_new_user li .x_left { display: inline-block; margin-right: 10px; vertical-align: top }
+.mainfocus_new_user li:first-child { border-top: 0 }
+.mainfocus_new_user li .x_left img { width: 35px; height: 35px; border: 1px solid #d0d0d0; border-radius: 5px }
+.mainfocus_new_user li .x_left { display: inline-block; margin-right: 5px; vertical-align: top }
 .mainfocus_new_user li .x_right { display: inline-block }
 .mainfocus_new_user li .x_right h3 { overflow: hidden; margin: 0; margin-bottom: 5px; width: 15em; color: #404040; text-overflow: ellipsis; white-space: nowrap }
 .mainfocus_new_user li .x_right span { color: #555 }
 .mainfocus_hr { border-top: 1px dashed #ccc }
 .mainfocus_new_user li a:hover { text-decoration: none }
 .mainfocus_new_user li .x_right h3:hover { color: #0084b4; text-decoration: underline }
+
+.mainfocus_user_shortcut { margin-top: 25px; width: 100% }
+.mainfocus_user_shortcut tr { width: 100% }
+.mainfocus_user_shortcut tr td { padding-right: 10px; width: 30%; text-align: center }
+.mainfocus_user_shortcut img { width: 50px; height: 50px }
+.mainfocus_user_shortcut span { color: #353535 }

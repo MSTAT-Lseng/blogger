@@ -2,7 +2,7 @@
 $html .= <<<HTML
 <div class="about_frame">
 <div class="x_center">
-<img src="../main/img/logo-color.png" class="x_logo">
+<img src="../main/img/logo-color.png" class="x_logo" title="萌新 Blogger LOGO">
 </div>
 <h3>关于</h3>
 <p>萌新 Blogger 是由过气萌新在2019年6月发起的一个社区项目。于2020年1月完成第一版开发，并于2020年7月上线。</p>

@@ -41,3 +41,5 @@
 #headerbox_user_popmenu_frame ul li { padding: 4px 15px }
 #headerbox_user_popmenu_frame ul li a { display: block; color: #0084b4 }
 #headerbox_user_popmenu_frame ul .x_hr { border-bottom: 1px solid #dfdfdf }
+
+#header_display_update_information_area { margin: 0; padding: 7.5px; background: #fff9c4; text-align: center }
