@@ -11,8 +11,8 @@ $html .= <<<HTML
 <h3 id="create_topic">创建话题订阅</h3>
 <p>创建话题订阅之前，请用搜索功能查看想要创建的话题名称是否已经被占用。如果话题订阅名称已经被占用，您则需考虑一个新的话题订阅名称或等待当前使用该名称的话题订阅被删除，然后才能继续创建话题订阅。</p>
 <p>您可以点击 <a href="{$topicurl}create" target="_blank">点击此链接</a> 创建话题订阅或直接在 <a href="{$topicurl}" target="_blank">话题订阅分区首页</a> 创建话题订阅：</p>
-<img src="../main/img/document/topic_create.png"><br>
-<img src="../main/img/document/topic_create_2.png">
+<img src="../main/img/document/topic_create.png" title="创建话题订阅区域图片示例"><br>
+<img src="../main/img/document/topic_create_2.png" title="创建话题订阅页面图片示例">
 <p>填写好基本信息后点击创建，一个话题就创建好了。<br>
 <b>请注意：</b>创建之后话题订阅名称和分类将无法更改，请着重考虑。</p>
 <h3 id="change_item">添加或修改绑定条目</h3>

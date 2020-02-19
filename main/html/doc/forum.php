@@ -22,27 +22,27 @@ $html .= <<<HTML
 <img src="{$siteurl}main/img/document/forum_viewthread_1.png" title="帖子浏览页的图片示例">
 <h3 id="thread_rank">帖子等级</h3>
 <p>每个帖子都是有等级的，普通情况下，所有帖子都是一个级别。但是如果管理员手动修改后就会提升或降低级别，且会直接在帖子详情页中表现出来。</p>
-<img src="{$siteurl}main/img/document/forum_rank_0.png">
-<img src="{$siteurl}main/img/document/forum_rank_1.png">
+<img src="{$siteurl}main/img/document/forum_rank_0.png" title="帖子等级“社区推荐”的图片示例">
+<img src="{$siteurl}main/img/document/forum_rank_1.png" title="帖子等级“官方帖子”的图片示例">
 <h3 id="reply_thread">回复帖子</h3>
 <p>将详情页拉到最下方，你就能看见一级回复框。输入信息提交回复即可完成操作。<br>
 当然，在有回复的情况下点击该回复的 “回复” 链接就会触发二级评论输入框，输入信息提交回复即可完成二级回复。</p>
-<img src="{$siteurl}main/img/document/forum_replythread_0.png"><br>
-<img src="{$siteurl}main/img/document/forum_replythread_1.png"><br>
-<img src="{$siteurl}main/img/document/forum_replythread_2.png">
+<img src="{$siteurl}main/img/document/forum_replythread_0.png" title="一级回复帖子的图片示例"><br>
+<img src="{$siteurl}main/img/document/forum_replythread_1.png" title="二级回复帖子的图片示例"><br>
+<img src="{$siteurl}main/img/document/forum_replythread_2.png" title="回复帖子成功的图片示例">
 <p>其中，一级回复支持除音乐、视频、iframe外的 BBCode 代码，二级回复不允许所有 BBCode 代码。</p>
 <h3 id="extra_controller">拓展操作</h3>
 <p>在帖子详情页的回复区上方、正文区下方有拓展操作区。它们长这样：</p>
-<img src="{$siteurl}main/img/document/forum_extra_controller.png">
+<img src="{$siteurl}main/img/document/forum_extra_controller.png" title="拓展操作区的图片示例">
 <h3 id="share_thread">分享帖子</h3>
 <p>点击上方分享区支持的平台，你就可以快捷分享帖子到其它平台。如果上面没有你想要的平台，你也可以直接复制帖子的链接发送到其它平台。</p>
 <h3 id="add_collect">添加收藏</h3>
 <p>你可以将帖子添加到收藏中，这样，在你的个人主页-&gt;“收藏”导航就可以找到你收藏的帖子，方便的浏览你喜欢的帖子。如果您之后不喜欢或误触，也可以轻松的取消收藏。</p>
-<img src="{$siteurl}main/img/document/forum_collect.png">
+<img src="{$siteurl}main/img/document/forum_collect.png" title="用户收藏页的图片示例">
 <h3 id="change_thread">二次编辑</h3>
 <p>点击“编辑”链接就可以对帖子进行二次编辑。<br>
 不过要编辑的帖子是你发布的才可以进行操作（管理员也可以操作编辑）。并且，帖子的标题不能被修改。</p>
-<img src="{$siteurl}main/img/document/forum_change.png">
+<img src="{$siteurl}main/img/document/forum_change.png" title="修改帖子的图片示例">
 <h3 id="complaint_thread">举报帖子</h3>
 <p>点击 “举报帖子” 链接就可以提交举报信息到后台，管理员会进行审核后执行合适的动作。</p>
 <h3 id="delete_thread">删除帖子</h3>
