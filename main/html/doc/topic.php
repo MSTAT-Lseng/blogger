@@ -18,12 +18,12 @@ $html .= <<<HTML
 <h3 id="change_item">添加或修改绑定条目</h3>
 <p><b>首先您需要知道：话题订阅不能够随意添加帖子绑定</b>，只有当帖子的内容含有“#话题订阅名称#”时才能够添加绑定。其次，单个话题订阅最多能够添加100个绑定。单个用户最多能够创建50个话题订阅。</p>
 <p>进入帖子详情页面，点击“编辑”链接，跳转到帖子编辑界面。</p>
-<img src="../main/img/document/topic_change.png">
+<img src="../main/img/document/topic_change.png" title="话题订阅修改按钮图片示例">
 <p>在这里您能够添加/删除/清空/提交您的绑定。</p>
-<img src="../main/img/document/topic_change_2.png">
+<img src="../main/img/document/topic_change_2.png" title="话题订阅绑定修改图片示例">
 <h3 id="topic_browse">浏览话题订阅</h3>
 <p>您可以通过 <a href="{$topicurl}" target="_blank">话题订阅分区首页</a> 和链接进入话题详情页，目前我们把话题分成了九大类，帮助用户精确查找话题。“最近创建”则增加了话题订阅的曝光机会。</p>
-<img src="../main/img/document/topic_browse.png">
+<img src="../main/img/document/topic_browse.png" title="话题订阅首页图片示例">
 </div>
 HTML
 ;

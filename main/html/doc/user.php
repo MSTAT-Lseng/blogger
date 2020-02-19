@@ -11,13 +11,13 @@ $html .= <<<HTML
 这也是{$sitename_cn} 账户系统最重要的意义。</p>
 <h3 id="register_account">注册账户</h3>
 <p>您可以 <a href="{$siteurl}user/register" target="_blank">点击此处</a> 跳转到账户注册页面。</p>
-<img src="{$siteurl}main/img/document/user_register.png">
+<img src="{$siteurl}main/img/document/user_register.png" title="账户注册页面示例">
 <p>填写以上信息后，点击下面的按钮，一个账号就会被生成。<br>
 <b>注意：注册时的密码不会被显示，会被掩码覆盖。</b><br>
 注册成功后不会被立即登录，您需要从登录页面中输入信息才可以使用你的账号。</p>
 <h3 id="login_account">登录账户</h3>
 <p>您可以 <a href="{$siteurl}user/login" target="_blank">点击此处</a> 跳转到账户登录页面。</p>
-<img src="{$siteurl}main/img/document/user_login.png">
+<img src="{$siteurl}main/img/document/user_login.png" title="账户登录页面示例">
 <p><b>登录功能需要浏览器支持 Cookie 功能，否则无法使登录状态生效。</b><br>
 输入注册时所使用的邮箱和密码，完成登录。我们会将登录密钥储存在浏览器的 Cookie 中。<br>
 有关于登录时长的选项，勾选后可以使浏览器在日期截止后自动删除 Cookie 密钥，使得登录状态取消。</p>
