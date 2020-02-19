@@ -23,9 +23,9 @@ $html .= <<<HTML
 有关于登录时长的选项，勾选后可以使浏览器在日期截止后自动删除 Cookie 密钥，使得登录状态取消。</p>
 <h3 id="signout_account">登出账户</h3>
 <p>首先您需要点击头部导航栏右边的头像标志，跳转到个人主页。</p>
-<img src="{$siteurl}main/img/document/user_signout_0.png">
+<img src="{$siteurl}main/img/document/user_signout_0.png" title="头像标志">
 <p>点击“退出登录”按钮即可完成登出。</p>
-<img src="{$siteurl}main/img/document/user_signout_1.png">
+<img src="{$siteurl}main/img/document/user_signout_1.png" title="退出登录按钮示例">
 <h3 id="user_prop">账户属性</h3>
 <p>{$sitename_cn} 的用户账户有以下基本属性：</p>
 <ul>
@@ -44,16 +44,16 @@ $html .= <<<HTML
 <p>正常情况下，除用户邮箱和密码外的所有信息都有可能被展示给其它人，有些属性（比如用户UID、用户注册日期）是系统生成和分配的，不允许修改；还有些属性（用户邮箱）是用户注册后就不允许被修改的；其它属性均可以多次修改。但是有些属性（例如昵称、密码等）不允许留白。</p>
 <h3 id="user_settings">用户信息编辑</h3>
 <p>您可以通过个人主页中 “退出登录” 左边的按钮进行编辑个人信息，您也可以用鼠标滑到标题栏头像标识上，然后再滑到 “个人设置” 条目。</p>
-<img src="{$siteurl}main/img/document/user_settings_0.png">
+<img src="{$siteurl}main/img/document/user_settings_0.png" title="个人设置示例">
 <p>在这里你能够编辑你有权编辑的账号属性。</p>
-<img src="{$siteurl}main/img/document/user_settings_1.png">
+<img src="{$siteurl}main/img/document/user_settings_1.png" title="个人设置页面示例">
 <h3 id="user_level">用户等级</h3>
 <p>{$sitename_cn} 的用户系统将用户账户分为了14个等级，几个等级之间的权益有所区别，往往等级越高权力越大。</p>
-<img src="{$siteurl}main/img/document/user_level.png">
+<img src="{$siteurl}main/img/document/user_level.png" title="分为禁言组、普通账户组、管理账户组和站长组。通过发送有效帖子升级账户等级。">
 <h3 id="user_friends">用户好友</h3>
 <p>{$sitename_cn} 提供了方便的好友关注功能，只需要进行简单的操作，你就能关注你感兴趣的站内好友。<br>
 通过任何一种方式进入目标关注的个人主页后，只需要点击 “关注用户” 按钮就可以关注该用户。</p>
-<img src="{$siteurl}main/img/document/user_friends_0.png">
+<img src="{$siteurl}main/img/document/user_friends_0.png" title="关注用户按钮示例">
 <p>关注后，您可以在自己的个人主页的 “关注” 导航中看到你所关注的人：</p>
 <img src="{$siteurl}main/img/document/user_friends_1.png">
 <p>如果你想取消关注该好友也很简单，原本的 “关注用户” 按钮已经变为了 “取消关注” 按钮，再次按下就会从关注列表里消失。</p>
