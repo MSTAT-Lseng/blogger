@@ -11,15 +11,15 @@ $html .= <<<HTML
 同时，对于开发者来说，它能够成为您储存在网络上的文本信息的工具。</p>
 <h3 id="post_thread">发布帖子</h3>
 <p>发布帖子很简单，<a href="{$forumurl}create">点击这里</a> 进入编辑界面或在帖子条目浏览页中点击 “发布新帖子”。</p>
-<img src="{$siteurl}main/img/document/forum_postthread_0.png">
+<img src="{$siteurl}main/img/document/forum_postthread_0.png" title="帖子条目浏览页中“发布新帖子”的图片示例">
 <p>进入编辑界面后，你可以看到标题和内容输入栏，填写文本后发布就可以生成一个新的帖子。<br>
 同时，{$sitename_cn} 的论坛发帖系统还可以支持富文本的插入。点击上方的图标可以便捷的插入常用的富文本媒体，但是如果想要查看全部代码则需要进入 <a href="{$forumurl}bbcode">BBCode 指南</a>。</p>
-<img src="{$siteurl}main/img/document/forum_postthread_1.png">
+<img src="{$siteurl}main/img/document/forum_postthread_1.png" title="帖子创建页的图片示例">
 <h3 id="view_thread">查看帖子</h3>
 <p>您可以通过信息流展示的列表进入查看帖子，也可以通过其他人给您的链接直接进入浏览界面。</p>
-<img src="{$siteurl}main/img/document/forum_viewthread_0.png">
+<img src="{$siteurl}main/img/document/forum_viewthread_0.png" title="帖子条目浏览页的图片示例">
 <p>进入详情页后，最顶端的文本就是帖子的标题，其次是作者和发布时间等其它信息，然后就是正文</p>
-<img src="{$siteurl}main/img/document/forum_viewthread_1.png">
+<img src="{$siteurl}main/img/document/forum_viewthread_1.png" title="帖子浏览页的图片示例">
 <h3 id="thread_rank">帖子等级</h3>
 <p>每个帖子都是有等级的，普通情况下，所有帖子都是一个级别。但是如果管理员手动修改后就会提升或降低级别，且会直接在帖子详情页中表现出来。</p>
 <img src="{$siteurl}main/img/document/forum_rank_0.png">

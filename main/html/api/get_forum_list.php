@@ -1,0 +1,25 @@
+<?php
+$siteurl = site_url;
+$html .= <<<HTML
+<div class="api_frame">
+<h2>获取帖子信息流</h2>
+<hr>
+<h3>1. 对应位置</h3>
+对应<b style="color: #e53935;">Blogger 社区板块的“帖子信息流”区域的数据</b>。
+<h3>2. 查询最新帖子的tid号</h3>
+<pre class="api_simple_code">
+{$siteurl}api/get_forum_list/<span style="color: #e53935;">?type=latestTid</span><span style="color: #388e3c;">&code=<i>random</i></span>
+</pre>
+<p><b>注：</b><span style="color: #e53935;">红色为必选项，</span><span style="color: #388e3c;">绿色为可选项</span>，<span><i>斜体为非固定数据</i></span>。</p>
+<p><b>type=latestTid 的释义：</b><br>此参数表明了客户端向服务器索取最新帖子的tid数据。</p>
+<p><b>code=<i>random</i> 的释义：</b><br>此参数是防止程序读取本地缓存数据导致无法获取最新服务器数据而制定的。其中<i>random</i>的数据必须每次都不同才能生效。</p>
+<b>返回的数据：</b>
+<pre class="api_simple_code">
+<span style="color: #808080;">{</span>
+  <span style="color: #808080;">"</span>latestTid<span style="color: #808080;">": "</span><span style="color: #008000">2</span><span style="color: #808080;">"</span>
+<span style="color: #808080;">}</span>
+</pre>
+<p><b>“latestTid”</b>包含了最新帖子的tid数。</p>
+</div>
+HTML
+;
