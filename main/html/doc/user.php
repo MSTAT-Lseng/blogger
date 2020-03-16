@@ -55,16 +55,16 @@ $html .= <<<HTML
 通过任何一种方式进入目标关注的个人主页后，只需要点击 “关注用户” 按钮就可以关注该用户。</p>
 <img src="{$siteurl}main/img/document/user_friends_0.png" title="关注用户按钮示例">
 <p>关注后，您可以在自己的个人主页的 “关注” 导航中看到你所关注的人：</p>
-<img src="{$siteurl}main/img/document/user_friends_1.png">
+<img src="{$siteurl}main/img/document/user_friends_1.png" title="关注页面示例">
 <p>如果你想取消关注该好友也很简单，原本的 “关注用户” 按钮已经变为了 “取消关注” 按钮，再次按下就会从关注列表里消失。</p>
-<img src="{$siteurl}main/img/document/user_friends_2.png">
+<img src="{$siteurl}main/img/document/user_friends_2.png" title="取消关注按钮示例">
 <h3 id="user_mail">站内邮箱功能</h3>
 <p>站内邮箱功能又叫做站内私信功能，用户可以发送私密的短消息到对方账户的收件箱中。发送邮件也很简单，在目标用户的 “发送邮件” 按钮点击就可以进入详细发信界面。</p>
-<img src="{$siteurl}main/img/document/user_email_0.png"><br>
-<img src="{$siteurl}main/img/document/user_email_1.png">
+<img src="{$siteurl}main/img/document/user_email_0.png" title="发送邮件按钮示例"><br>
+<img src="{$siteurl}main/img/document/user_email_1.png" title="发送邮件页面示例">
 <p>如你所见，其实在发信页面会告诉你一些字数限制，但是作为私信邮箱来说内容已经能够满足绝大多数场景。填写信件标题和内容，再点击发送，一封邮件就可以被发送出去了。你可以在导航头像悬浮的拓展栏中找到 “收件箱” 一栏，查看你发出和接收的邮件。</p>
-<img src="{$siteurl}main/img/document/user_email_2.png"><br><br>
-<img src="{$siteurl}main/img/document/user_email_3.png">
+<img src="{$siteurl}main/img/document/user_email_2.png" title="收件箱按钮示例"><br><br>
+<img src="{$siteurl}main/img/document/user_email_3.png" title="收件箱页面示例">
 </div>
 
 HTML
