@@ -49,7 +49,7 @@ if ($list_obj->num_rows > 0) {
         $thread_date = $a['ctime'];
         $html .= <<<HTML
 <li>
-<div class="x_avatar"><img src="{$user_avatar}"></div>
+<div class="x_avatar"><img src="{$user_avatar}" title="用户头像"></div>
 <div class="x_info">
 <a href="?tid={$tid_obj}" class="x_title">{$title_obj}</a>
 <span><a href="../user/?{$user_uid}">{$user_name}</a> | {$thread_date}</span>
@@ -67,7 +67,7 @@ $html .= <<<HTML
 <div class="forum_list_page_controller">
 <a href="./?p={$last_page}">‹‹</a>
 <form action="./" method="get">
-<input type="text" name="p" value="{$query_page}">
+<input type="text" name="p" value="{$query_page}" placeholder="页码">
 </form>
 <a href="./?p={$next_page}">››</a>
 <span>（全 {$all_page} 页）</span>

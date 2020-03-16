@@ -1,5 +1,4 @@
 <?php
-@(require '/../plugin/editor_extra_frame.php');
 $x_local_thread_username = $base_user->format_userinfo('name', $pre_thread_user['name']);
 $x_local_thread_useravatar = $base_user->format_userinfo('avatar', $pre_thread_user['avatar']);
 // 帖子等级

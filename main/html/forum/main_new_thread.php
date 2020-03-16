@@ -15,7 +15,7 @@ if ($new_thread_obj->num_rows > 0) {
         $html .= <<<HTML
 <li style="background: {$new_thread_dark}">
 <div class="x_avatar">
-<img src="{$local_pre_avatar}">
+<img src="{$local_pre_avatar}" title="用户头像">
 </div>
 <div class="x_info">
 <a href="{$siteurl}user/?{$local_pre_uid}" class="x_title">{$local_pre_name}</a>
@@ -24,6 +24,11 @@ if ($new_thread_obj->num_rows > 0) {
 </li>
 
 HTML;
+        if ($new_thread_dark == "#fff") {
+            $new_thread_dark = "#f7f7f7";
+        } else {
+            $new_thread_dark = "#fff";
+        }
     }
     $html .= "</ul>\n<div class=\"mainfocus_hr\"></div>\n";
 } else {
