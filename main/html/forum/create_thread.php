@@ -1,5 +1,4 @@
 <?php
-@(require '/../plugin/editor_extra_frame.php');
 $html .= <<<HTML
 <div class="thread_create">
 <h2>创建新帖子</h2>

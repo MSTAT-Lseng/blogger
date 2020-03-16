@@ -1,5 +1,6 @@
 <?php
 $new_thread_obj = $base_sql->queryData($base_sql->table_forum, "ORDER BY `" . $base_sql->table_forum . "`.`id` DESC LIMIT 0, 5");
+$new_thread_dark = "#fff";
 $forumurl = forum_url;
 $siteurl = site_url;
 if ($new_thread_obj->num_rows > 0) {
@@ -12,7 +13,7 @@ if ($new_thread_obj->num_rows > 0) {
         $local_pre_avatar = $base_user->format_userinfo('avatar', $local_pre_user['avatar']);
         $local_pre_title = $base_forum->getThreadContent($local_pre_tid)['title'];
         $html .= <<<HTML
-<li>
+<li style="background: {$new_thread_dark}">
 <div class="x_avatar">
 <img src="{$local_pre_avatar}">
 </div>

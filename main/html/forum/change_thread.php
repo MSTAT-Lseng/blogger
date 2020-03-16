@@ -1,5 +1,4 @@
 <?php
-@(require '/../plugin/editor_extra_frame.php');
 $pre_tid_obj = $base_forum->getThreadContent($pre_tid);
 $pre_title = $pre_tid_obj['title'];
 $pre_content = $pre_tid_obj['content'];
