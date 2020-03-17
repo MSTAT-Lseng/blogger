@@ -14,6 +14,7 @@
 </head>
 <body>
 <div class="blogger">
+<div id="update_information_displayed"></div>
 <?php if ($b) { require 'header.php'; } ?>
 <?php echo $this->pagehtml; ?>
 <?php if ($c) { require 'footer.php'; } ?>

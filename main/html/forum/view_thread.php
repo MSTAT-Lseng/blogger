@@ -17,7 +17,7 @@ $html .= <<<HTML
 <h2 class="forum_view_title">{$pre_title}</h2>
 <div class="forum_content_frame">
 <div class="forum_content_left">
-<img src="{$x_local_thread_useravatar}">
+<img src="{$x_local_thread_useravatar}" title="用户头像">
 </div>
 <div class="forum_content_right">
 <h3 class="x_username"><a href="../user/?{$pre_uid}">{$x_local_thread_username}</a> <span class="x_username_span"> - UID：{$pre_uid}</span></h3>
@@ -30,15 +30,14 @@ $html .= <<<HTML
 <div class="forum_share_frame">
 
 HTML;
-@(require '/../plugin/share_view.php');
 $html .= buildShareView(site_url . 'data/?module=thread&id=' . $pre_tid);
 $html .= <<<HTML
 
 <pre></pre>
-<img src="../main/img/forum_collect.png"> <a href="collect?tid={$pre_tid}">加收藏</a>
-<img src="../main/img/forum_reedit.png"> <a href="change?tid={$pre_tid}">编辑</a>
-<img src="../main/img/forum_delete.png"> <a href="delete?tid={$pre_tid}">删除帖子</a>
-<img src="../main/img/forum_complaint.png"> <a href="complaint?tid={$pre_tid}">举报</a>
+<img src="../main/img/forum_collect.png" title="加收藏"> <a href="collect?tid={$pre_tid}">加收藏</a>
+<img src="../main/img/forum_reedit.png" title="编辑"> <a href="change?tid={$pre_tid}">编辑</a>
+<img src="../main/img/forum_delete.png" title="删除帖子"> <a href="delete?tid={$pre_tid}">删除帖子</a>
+<img src="../main/img/forum_complaint.png" title="举报"> <a href="complaint?tid={$pre_tid}">举报</a>
 </div>
 <div class="forum_reply_frame">
 

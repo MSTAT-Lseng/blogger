@@ -16,7 +16,7 @@
 <div class="headeruser_box">
 <?php
 if ($this->islogined) {
-    echo "<a href=\"" . site_url . "user/?" . $this->user_login_uid . "\" class=\"header_userframe\">\n<img src=\"" . $this->user_login_avatar . "\">\n</a>";
+    echo "<a href=\"" . site_url . "user/?" . $this->user_login_uid . "\" class=\"header_userframe\">\n<img src=\"" . $this->user_login_avatar . "\" title=\"点击进入个人主页\">\n</a>";
     @(require 'header_user_popmenu.php');
 } else {
     echo '<a href="' . site_url . 'user/login">登录</a>
