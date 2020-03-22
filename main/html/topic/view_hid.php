@@ -1,5 +1,4 @@
 <?php
-@(require '/../plugin/share_view.php');
 $pre_type_format = $base_topic->formatType($pre_type);
 $html .= <<<HTML
 <div class="topic_info_frame">

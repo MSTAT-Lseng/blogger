@@ -63,15 +63,15 @@ $html .= <<<HTML
 
 <h2>分类浏览</h2>
 <div class="topic_preview_type">
-<a href="?type=1"><img src="../main/img/topic/item_1.png"></a>
-<a href="?type=2"><img src="../main/img/topic/item_2.png"></a>
-<a href="?type=3"><img src="../main/img/topic/item_3.png"></a>
-<a href="?type=4"><img src="../main/img/topic/item_4.png"></a>
-<a href="?type=5"><img src="../main/img/topic/item_5.png"></a>
-<a href="?type=6"><img src="../main/img/topic/item_6.png"></a>
-<a href="?type=7"><img src="../main/img/topic/item_7.png"></a>
-<a href="?type=8"><img src="../main/img/topic/item_8.png"></a>
-<a href="?type=0"><img src="../main/img/topic/item_9.png"></a>
+<a href="?type=1"><img src="../main/img/topic/item_1.png" title="技术交流"></a>
+<a href="?type=2"><img src="../main/img/topic/item_2.png" title="影视新番"></a>
+<a href="?type=3"><img src="../main/img/topic/item_3.png" title="动漫绘画"></a>
+<a href="?type=4"><img src="../main/img/topic/item_4.png" title="音乐舞蹈"></a>
+<a href="?type=5"><img src="../main/img/topic/item_5.png" title="游戏娱乐"></a>
+<a href="?type=6"><img src="../main/img/topic/item_6.png" title="数码科技"></a>
+<a href="?type=7"><img src="../main/img/topic/item_7.png" title="人文生活"></a>
+<a href="?type=8"><img src="../main/img/topic/item_8.png" title="创意手工"></a>
+<a href="?type=0"><img src="../main/img/topic/item_9.png" title="其它类型"></a>
 </div>
 </div>
 HTML

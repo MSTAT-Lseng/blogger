@@ -23,7 +23,7 @@ $html .= <<<HTML
 <div class="user_header_module">
 <div class="user_header_frame">
 <div class="user_header_left">
-<img src="{$user_avatar}">
+<img src="{$user_avatar}" title="用户头像">
 </div>
 <div class="user_header_right">
 <div class="user_header_right_content">

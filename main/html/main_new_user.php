@@ -20,10 +20,10 @@ if ($new_user_data->num_rows > 0) {
 </a>
 </li>
 HTML;
-        if ($new_user_dark == "#fff") {
-            $new_user_dark = "#f7f7f7";
+        if ($new_thread_dark == "#fff") {
+            $new_thread_dark = "#f7f7f7";
         } else {
-            $new_user_dark = "#fff";
+            $new_thread_dark = "#fff";
         }
     }
     $html .= "\n<div class=\"mainfocus_hr\"></div>\n</ul>";
