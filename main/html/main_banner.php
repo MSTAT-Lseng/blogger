@@ -101,5 +101,10 @@ $html .= <<<HTML
 </div>
 </div>
 
-HTML
-;
+HTML;
+// 判断是否进行了版本更新，如果更新则提示清除缓存。
+if ($version_is_updated) {
+    $html .= <<<HTML
+<script type="text/javascript">\$(function(){f_display_updateTips()});</script>
+HTML;
+}

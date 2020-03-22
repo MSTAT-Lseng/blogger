@@ -46,13 +46,11 @@ $html .= <<<HTML
 </div>
 </div>
 <div class="mainfocus_right">
-<h3>新用户</h3>
 
 HTML;
-@(require 'main_new_user.php');
 $html .= <<<HTML
 
-<h3 class="mainfocus_title_margin">最近发表</h3>
+<h3 class="mainfocus_title_margin">最近动态</h3>
 
 HTML;
 @(require 'forum/main_new_thread.php');
