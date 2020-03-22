@@ -1,7 +1,6 @@
 <?php
 $siteurl = site_url;
-$new_user_data = $base_sql->queryData($base_sql->table_user, "ORDER BY `" . $base_sql->table_user . "`.`uid` DESC LIMIT 0, 5");
-$new_user_dark = "#fff";
+$new_user_data = $base_sql->queryData($base_sql->table_user, "ORDER BY `" . $base_sql->table_user . "`.`uid` DESC LIMIT 0, 3");
 if ($new_user_data->num_rows > 0) {
     $html .= "<ul class=\"mainfocus_new_user\">\n";
     while ($a = $new_user_data->fetch_assoc()) {
@@ -11,12 +10,12 @@ if ($new_user_data->num_rows > 0) {
         $new_user_uid = $new_user_array['uid'];
         $new_user_ctime = mb_substr($new_user_array['ctime'], 11);
         $html .= <<<HTML
-<li style="background: {$new_user_dark}">
+<li style="background: {$new_thread_dark}">
 <a href="{$siteurl}user?{$new_user_uid}">
 <div class="x_left"><img src="{$new_user_avatar}"></div>
 <div class="x_right">
-<h3>{$new_user_name}</h3>
-<span>UID：{$new_user_uid} / 注册时间：{$new_user_ctime}</span>
+<h3><b>{$new_user_name}</b> <small>注册了账户</small></h3>
+<span>注册时间：{$new_user_ctime}</span>
 </div>
 </a>
 </li>
