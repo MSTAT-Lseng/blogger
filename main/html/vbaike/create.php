@@ -2,14 +2,14 @@
 $html .= <<<HTML
 <div class="vbaike_create_frame">
 <div class="x_left">
-<img src="../../main/img/add_vbaike_avatar.png" id="fv_avatar_obj" onclick="fv_create_insertAvatar('fv_avatar_obj');">
+<img src="../../main/img/add_vbaike_avatar.png" id="fv_avatar_obj" onclick="fv_create_insertAvatar('fv_avatar_obj');" title="点击添加百科图片">
 <div class="x_block_prop">
 <ul>
 <li id="fv_create_prop_cache_0"><input class="x_first" placeholder="名称" value="中文名" maxlength="15">：<input class="x_second" placeholder="属性值" maxlength="80"><a href="javascript:fv_create_delProp('0');" title="删除属性"><img src="../../main/img/forum_delete.png" class="x_del"></a></li>
 <li id="fv_create_prop_cache_1"><input class="x_first" placeholder="名称" value="版权" maxlength="15">：<input class="x_second" placeholder="属性值" maxlength="80"><a href="javascript:fv_create_delProp('1');" title="删除属性"><img src="../../main/img/forum_delete.png" class="x_del"></a></li>
 </ul>
 <div class="x_add_prop">
-<img src="../../main/img/add_prop.png" class="x_del"> <a href="javascript:fv_create_addProp('x_block_prop');">添加属性</a>
+<img src="../../main/img/add_prop.png" class="x_del" title="添加属性"> <a href="javascript:fv_create_addProp('x_block_prop');">添加属性</a>
 </div>
 </div>
 </div>
@@ -17,23 +17,23 @@ $html .= <<<HTML
 <input type="text" id="fv_create_title" placeholder="请输入条目名称" value="请输入条目名称" maxlength="80">
 <div class="x_scanner_type">
 <p>条目分类：</p>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '1');" id="vbaike_scanner_option_1"><small class="x_nodisplay">1</small>音乐</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '2');" id="vbaike_scanner_option_2"><small class="x_nodisplay">2</small>影视</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '3');" id="vbaike_scanner_option_3"><small class="x_nodisplay">3</small>书籍</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '4');" id="vbaike_scanner_option_4"><small class="x_nodisplay">4</small>游戏</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '5');" id="vbaike_scanner_option_5"><small class="x_nodisplay">5</small>动漫</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '6');" id="vbaike_scanner_option_6"><small class="x_nodisplay">6</small>小说系列</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '7');" id="vbaike_scanner_option_7"><small class="x_nodisplay">7</small>画集</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '8');" id="vbaike_scanner_option_8"><small class="x_nodisplay">8</small>计算机语言</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '9');" id="vbaike_scanner_option_9"><small class="x_nodisplay">9</small>计算机程序</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '10');" id="vbaike_scanner_option_10"><small class="x_nodisplay">10</small>网络用语</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '11');" id="vbaike_scanner_option_11"><small class="x_nodisplay">11</small>团体名称</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '12');" id="vbaike_scanner_option_12"><small class="x_nodisplay">12</small>词汇</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '13');" id="vbaike_scanner_option_13"><small class="x_nodisplay">13</small>数学公式</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '14');" id="vbaike_scanner_option_14"><small class="x_nodisplay">14</small>名词</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '15');" id="vbaike_scanner_option_15"><small class="x_nodisplay">15</small>动词</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '16');" id="vbaike_scanner_option_16"><small class="x_nodisplay">16</small>形容词</span>
-<span class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '0');" id="vbaike_scanner_option_0"><small class="x_nodisplay">0</small>其他</span>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '1');" id="vbaike_scanner_option_1"><small class="x_nodisplay">1</small>音乐</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '2');" id="vbaike_scanner_option_2"><small class="x_nodisplay">2</small>影视</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '3');" id="vbaike_scanner_option_3"><small class="x_nodisplay">3</small>书籍</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '4');" id="vbaike_scanner_option_4"><small class="x_nodisplay">4</small>游戏</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '5');" id="vbaike_scanner_option_5"><small class="x_nodisplay">5</small>动漫</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '6');" id="vbaike_scanner_option_6"><small class="x_nodisplay">6</small>小说系列</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '7');" id="vbaike_scanner_option_7"><small class="x_nodisplay">7</small>画集</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '8');" id="vbaike_scanner_option_8"><small class="x_nodisplay">8</small>计算机语言</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '9');" id="vbaike_scanner_option_9"><small class="x_nodisplay">9</small>计算机程序</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '10');" id="vbaike_scanner_option_10"><small class="x_nodisplay">10</small>网络用语</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '11');" id="vbaike_scanner_option_11"><small class="x_nodisplay">11</small>团体名称</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '12');" id="vbaike_scanner_option_12"><small class="x_nodisplay">12</small>词汇</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '13');" id="vbaike_scanner_option_13"><small class="x_nodisplay">13</small>数学公式</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '14');" id="vbaike_scanner_option_14"><small class="x_nodisplay">14</small>名词</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '15');" id="vbaike_scanner_option_15"><small class="x_nodisplay">15</small>动词</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '16');" id="vbaike_scanner_option_16"><small class="x_nodisplay">16</small>形容词</div>
+<div class="vbaike_scanner_type_unselect" onclick="fv_create_selectType('x_scanner_type', '0');" id="vbaike_scanner_option_0"><small class="x_nodisplay">0</small>其他</div>
 </div>
 <textarea maxlength="1000" placeholder="请输入详细信息（最多1000字）" id="fv_create_content"></textarea>
 <h3 style="text-align: left">外部链接引用</h3>

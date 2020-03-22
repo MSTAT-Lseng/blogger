@@ -15,5 +15,6 @@ $html .= <<<HTML
 </div>
 <div class="clear"></div>
 </div>
+<script type="text/javascript">$(function(){f_usersign_checkcache(window.location.href)});</script>
 HTML
 ;
