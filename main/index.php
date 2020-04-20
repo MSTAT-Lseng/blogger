@@ -19,6 +19,8 @@ if (isset($_GET['type'])) {
             @(require 'css/vbaike.css');
             @(require 'css/search.css');
             @(require 'css/about.css');
+            @(require 'css/feedback.css');
+            @(require 'css/api.css');
             break;
         case 'js':
             header('content-type: application/x-javascript; charset=utf-8');
@@ -28,6 +30,9 @@ if (isset($_GET['type'])) {
             @(require 'js/forum.js');
             @(require 'js/topic.js');
             @(require 'js/vbaike.js');
+            if ($v_domain_checker && site_domain != $_SERVER['SERVER_NAME']) {
+              @(require 'js/dsmap.js');
+            }
             break;
     }
 }
