@@ -1,10 +1,9 @@
 <?php
-@(require '/../plugin/share_view.php');
 $pre_type_format = $base_vbaike->formatVbaikeType($pre_type);
 $html .= <<<HTML
 <div class="vbaike_browse_frame">
 <div class="x_titlebar">
-<h2>{$pre_name} <span class="x_type">{$pre_type_format}</span><img src="{$pre_uid_avatar}">
+<h2>{$pre_name} <span class="x_type">{$pre_type_format}</span><img src="{$pre_uid_avatar}" title="创建者用户头像">
 HTML;
 if ($pre_cert_state) {
     $html .= "<span class=\"vbaike_cert_tag\">已认证</span>";
@@ -13,7 +12,7 @@ $html .= <<<HTML
 <span class="x_extra">{$pre_ctime}<span class="x_light"> | 本条目由 <a href="../user/?{$pre_uid}">{$pre_uid_name}</a> 创建</span></span></h2>
 </div>
 <div class="x_left">
-<img src="{$pre_avatar}">
+<img src="{$pre_avatar}" title="微百科条目图片">
 <div class="x_share">
 
 HTML;
@@ -21,13 +20,13 @@ $html .= buildShareView(site_url . 'data/?module=vbaike&id=' . $pre_bid);
 $html .= <<<HTML
 
 <div class="x_control">
-<img src="../main/img/forum_collect.png">
+<img src="../main/img/forum_collect.png" title="收藏">
 <a href="collect?bid={$pre_bid}">收藏</a>
-<img src="../main/img/forum_reedit.png">
+<img src="../main/img/forum_reedit.png" title="编辑">
 <a href="edit?bid={$pre_bid}">编辑</a>
-<img src="../main/img/forum_delete.png">
+<img src="../main/img/forum_delete.png" title="删除">
 <a href="delete?bid={$pre_bid}">删除</a>
-<img src="../main/img/forum_complaint.png">
+<img src="../main/img/forum_complaint.png" title="举报">
 <a href="complaint?bid={$pre_bid}">举报</a>
 </div>
 </div>
