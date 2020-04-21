@@ -32,6 +32,7 @@ if (isset($_GET['hid'])) {
             $html .= (new failedModule())->create('提示', '该话题订阅已被锁定，暂时无法查看');
             $base->requireHtmlFrame($html, true, true);
         } else {
+            @(require '../main/html/plugin/share_view.php');
             @(require '../main/html/topic/view_hid.php');
             $base->requireHtmlFrame($html, true, true);
         }

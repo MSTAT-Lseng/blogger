@@ -35,6 +35,7 @@ if (isset($_GET['bid'])) {
             $html .= (new failedModule())->create('提示', '该微百科条目已被锁定，暂时无法查看');
             $base->requireHtmlFrame($html, true, true);
         } else {
+            @(require '../main/html/plugin/share_view.php');
             @(require '../main/html/vbaike/view_bid.php');
             $base->requireHtmlFrame($html, true, true);
         }
