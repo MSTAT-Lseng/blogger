@@ -16,9 +16,9 @@ function fv_create_addProp(a) {
 }
 
 function fv_create_selectType(a, b) {
-	$("." + a + " span").removeClass("vbaike_scanner_type_unselect");
-	$("." + a + " span").removeClass("vbaike_scanner_type_select");
-	$("." + a + " span").addClass("vbaike_scanner_type_unselect");
+	$("." + a + " div").removeClass("vbaike_scanner_type_unselect");
+	$("." + a + " div").removeClass("vbaike_scanner_type_select");
+	$("." + a + " div").addClass("vbaike_scanner_type_unselect");
 	$("#vbaike_scanner_option_" + b).removeClass("vbaike_scanner_type_unselect");
 	$("#vbaike_scanner_option_" + b).addClass("vbaike_scanner_type_select")
 };
@@ -29,7 +29,7 @@ function fv_create_insertLink(a) {
 		var d = prompt("请输入注释文字");
 		if (null != d && 0 < d.length) {
 			var c = Math.random(),
-				e = '<li id="fv_create_link_cache_' + c + '"><a href="#" target="_blank">TEXT</a><img src="../../main/img/forum_delete.png" style="cursor: pointer; padding-left: 5px; vertical-align: middle" onclick="fv_create_delLink(\'' + c + "', '" + a + "');\"></li>";
+				e = '<li id="fv_create_link_cache_' + c + '"><a href="#" target="_blank">TEXT</a><img src="../../main/img/forum_delete.png" style="cursor: pointer; padding-left: 5px; vertical-align: middle" onclick="fv_create_delLink(\'' + c + "', '" + a + "');\" title=\"删除引用链接\"></li>";
 			0 < $("." + a + " li").length ? $("." + a).append(e) : $("." + a).html(e);
 			$(document.getElementById("fv_create_link_cache_" + c)).children("a").attr("href", b);
 			$(document.getElementById("fv_create_link_cache_" + c)).children("a").text(d)
