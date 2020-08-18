@@ -4,6 +4,14 @@ require 'main/php/base.php';
 header('content-type: text/html; charset=utf-8');
 $can_config = false; // 请注意：请在需要开始配置之前将此值修改为 true，配置完毕后修改为 false，防止被其他人配置。
 
+/*
+  config_version 释义：
+  指定了从某一版本的还原点开始配置 MySQL数据表，比如从 1.0.1 版本开始升级，需要配置 lottery 数据表，但是已经配置完了基础数据表，为了防止重复配置，可以指定 config_version 为 101。
+  这样，程序就不会再重复配置基础数据表，保障了结构的稳定性。
+  config_version 指定的是 config.php 中的 app_version_code 值，并且指定的是升级前的某一个版本。
+*/
+$config_version = 101;
+
 if ($can_config) {
     // 新建数据表
     // 主站主页的聚焦区域数据存储
