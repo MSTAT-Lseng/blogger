@@ -17,9 +17,19 @@ if (isset($_GET['type'])) {
         header('Content-Type:application/json; charset=utf-8');
         echo $json;
     } else {
-        if ($_GET['type'] == "threadList") {
-            // code...
-        } else {
+        if ($_GET['type'] == "streamIndex") {
+            // 判断是否传入 tidstart、tidend
+            if (isset($_GET['tidstart'], $_GET['tidend'])) {
+                // 格式化 tidstart、tidend 为 int 类型
+                $tidstart_param = (int) $_GET['tidstart'];
+                $tidend_param = (int) $_GET['tidend'];
+                // 检查 tidstart、tidend 是否为 0、检查 tidstart 是否小于 tidend、检查两个参数的间隔是否大于25
+                if (($tidstart_param != 0 && $tidend_param != 0) && ($tidstart_param < $tidend_param) && ($tidend_param - $tidstart_param < 26)) {
+                    // 引入配置
+                    echo "check successful.";
+                }
+            } else {
+            }
         }
     }
 } else {
