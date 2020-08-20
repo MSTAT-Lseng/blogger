@@ -13,6 +13,7 @@ $can_config = false; // 请注意：请在需要开始配置之前将此值修�
 $config_version = 101;
 
 if ($can_config) {
+  if ($config_version < 101) {
     // 新建数据表
     // 主站主页的聚焦区域数据存储
     $sql->query("CREATE TABLE `blogger`.`$base_sql->table_mainfocus`( `type` TINYTEXT NOT NULL, `title` TEXT NOT NULL, `img` TEXT NOT NULL, `link` TEXT NOT NULL, `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, `id` INT UNSIGNED NOT NULL AUTO_INCREMENT, PRIMARY KEY(id) ) ENGINE = MyISAM COMMENT = '主站聚焦模块数据';");
