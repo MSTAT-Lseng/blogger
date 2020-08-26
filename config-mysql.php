@@ -57,7 +57,14 @@ if ($can_config) {
     ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL)";
     $sql->query($sql_default_main_focus_data);
     $sql->query("INSERT INTO `$base_sql->table_mainfocus`( `type`, `title`, `img`, `link`, `ctime`, `id` ) VALUES( 'topic_recommend', '未设定', '../main/img/topic_default.png', '#', CURRENT_TIMESTAMP, NULL )");
+    configVersion102($sql, $base_sql);
     echo "<small>初次配置数据库动作已经执行。</small>";
+  } else {
+    if ($config_version > 100 && $config_version < 102) {
+      configVersion102($sql, $base_sql);
+      echo "<small>从版本 " . $config_version . " 升级至版本 102 所需的数据表配置成功。</small>";
+    }
+  }
 } else {
     echo "<small>配置约束未解除。</small>";
 }
