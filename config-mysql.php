@@ -68,3 +68,11 @@ if ($can_config) {
 } else {
     echo "<small>配置约束未解除。</small>";
 }
+
+function configVersion102($sql, $base_sql)
+{
+  // 配置了 1.0.2 版本所需要的数据库升级
+  // 配置抽奖数据表
+  $sql->query("CREATE TABLE `blogger`.`$base_sql->table_lottery_info` ( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '抽奖ID' , `uid` INT NOT NULL COMMENT '抽奖人UID' , `lotteryid` INT NOT NULL COMMENT '奖品ID' , `ctime` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP COMMENT '抽奖时间' , `contact` TEXT NOT NULL COMMENT '联系方式' ,
+    PRIMARY KEY (`id`) ) ENGINE = InnoDB COMMENT = '抽奖信息数据表';");
+}
