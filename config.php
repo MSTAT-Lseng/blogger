@@ -21,8 +21,8 @@ define('about_url', site_url . 'about/');
 define('feedback_url', site_url . 'feedback/');
 
 // version 定义
-define('app_version_code', '101');
-define('app_version_name', 'v1.0.1');
+define('app_version_code', '102');
+define('app_version_name', 'v1.0.2');
 define('app_version_type', 'stable');
 define('rating_management_version', 'v1.0.0');
 
