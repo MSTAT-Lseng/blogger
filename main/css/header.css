@@ -26,7 +26,7 @@
  .headersearch_box_mobile { margin: 0 15px; padding: 10px 15px; border: 1px solid #ccc; border-radius: 9999px; background: #fff }
  .headersearch { width: 90% }
 }
-@media (max-width:530px) { .headersearch { width: 90% } }
+@media (max-width:530px) { .headersearch { width: 85% } }
 @media (max-width:300px) { .headersearch { width: 80% } }
 @media (max-width:180px) { .header_submitsearch { display: none } }
 
