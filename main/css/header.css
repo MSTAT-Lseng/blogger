@@ -28,7 +28,7 @@
 }
 @media (max-width:530px) { .headersearch { width: 85% } }
 @media (max-width:300px) { .headersearch { width: 80% } }
-@media (max-width:180px) { .header_submitsearch { display: none } }
+@media (max-width:220px) { .header_submitsearch { display: none } }
 
 .headeruser_box { float: right; margin-right: 15px; line-height: 50px; user-select: none }
 .headeruser_box a { margin-right: 5px; color: #fff; user-select: auto }
