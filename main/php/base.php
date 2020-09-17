@@ -78,6 +78,9 @@ class baseSql
     var $table_topic_item = "topic_item";
     // 话题订阅条目数据表
     var $table_vbaike = "vbaike";
+    // 微百科数据表
+    var $table_lottery_info = "lottery_info";
+    // 抽奖信息数据表
     function __construct($a)
     {
         $this->sql_body = $a;
