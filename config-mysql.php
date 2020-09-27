@@ -10,7 +10,7 @@ $can_config = false; // 请注意：请在需要开始配置之前将此值修�
   这样，程序就不会再重复配置基础数据表，保障了结构的稳定性。
   config_version 指定的是 config.php 中的 app_version_code 值，并且指定的是升级前的某一个版本。
 */
-$config_version = 101;
+$config_version = 100;
 
 if ($can_config) {
   if ($config_version < 101) {

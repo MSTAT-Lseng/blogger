@@ -19,6 +19,12 @@ define('talkgroup_url', site_url . 'tgroup/');
 define('wangzhong_url', 'http://example.com'); // 请按照需要修改此配置
 define('about_url', site_url . 'about/');
 define('feedback_url', site_url . 'feedback/');
+define('lottery_url', site_url . 'lottery/');
+
+// 功能定义
+define('visitors_uid', 2); // 访客账户 UID。
+define('allow_visitors_permission', true); // 是否允许访客账号发布信息
+define('allow_quickregister_permission', true); // 是否允许快速注册选项
 
 // version 定义
 define('app_version_code', '102');
