@@ -41,7 +41,6 @@ if (isset($_GET['lname'])) {
         $base->requireHtmlFrame($html, true, true);
     }
 } else {
-    // 抽奖分区暂不对外开放
-    $html .= (new failedModule())->create('提示', '该分区不对外开放，如有创建抽奖需求，可通过邮件联系。');
+    require '../main/html/lottery/home.php';
     $base->requireHtmlFrame($html, true, true);
 }

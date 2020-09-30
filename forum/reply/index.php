@@ -60,5 +60,5 @@ if (isset($_POST['tid'], $_POST['reply'])) {
         }
     }
 } else {
-    header('location:' . site_url . 'user/login');
+    header('location:' . site_url);
 }
