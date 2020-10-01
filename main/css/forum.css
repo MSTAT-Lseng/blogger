@@ -96,6 +96,8 @@ for ($i = 1; $i <= 50; $i++) {
 .bbcode_image { max-width: 100% }
 .bbcode_video { max-width: 100% }
 .bbcode_iframe { width: 100%; max-width: 500px; height: 300px; border: 1px solid #ccc }
+.bbcode_center { text-align: center }
+.bbcode_right { text-align: right }
 
 .forum_view_box { margin: auto; padding: 20px; max-width: 65pc }
 .forum_view_title { color: #404040; font-weight: 700; font-size: 20px }

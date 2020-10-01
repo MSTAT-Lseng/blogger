@@ -1,0 +1,20 @@
+.lottery_introduction_frame { margin: auto; padding: 20px 15px; max-width: 75pc }
+.lottery_introduction_frame .x_top_banner { text-align: center }
+.lottery_introduction_frame .x_top_banner h2 { color: #252525; font-size: 24px }
+.lottery_introduction_frame .x_top_banner .x_quote { color: #353535; font-size: 14px }
+.lottery_introduction_frame .x_top_banner .x_subtitle { color: #454545; font-size: 20px }
+
+.lottery_introduction_frame .x_top_banner .x_left_big { float: left; margin-right: 10px; width: 60% }
+.lottery_introduction_frame .x_top_banner .x_right_small { float: left; width: 30% }
+.lottery_introduction_frame .x_top_banner .x_clear { clear: both }
+.lottery_introduction_frame .x_top_banner .x_item_frame { margin: auto; max-width: 800px }
+@media (max-width:640px) {
+ .lottery_introduction_frame .x_top_banner .x_left_big, .lottery_introduction_frame .x_top_banner .x_left_small { clear: both!important; margin-right: 0!important; width: 100%!important }
+ .lottery_introduction_frame .x_top_banner .x_right_small, .lottery_introduction_frame .x_top_banner .x_right_big { clear: both!important; margin-top: 15px!important; width: 100%!important }
+}
+
+.lottery_introduction_frame .x_top_banner .x_hr { margin-bottom: 20px }
+.lottery_introduction_frame .x_top_banner .x_left_small { float: left; margin-right: 10px; width: 30% }
+.lottery_introduction_frame .x_top_banner .x_right_big { float: left; width: 60% }
+
+.lottery_introduction_frame .x_top_banner .x_contact_button { display: inline-block; margin-top: 10px; padding: 10px 20px; border-radius: 5px; background: #2196f3; color: #fff; font-size: 14px }

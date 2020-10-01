@@ -169,3 +169,13 @@
 .user_main_info h2 { margin-bottom: 10px; padding-bottom: 5px; border-bottom: 1px dashed #ccc; font-size: 1pc }
 .user_main_info .x_block { display: inline-block; margin-right: 10px; margin-bottom: 10px; min-width: 45%; color: #454545 }
 .user_main_info .x_block .x_large { color: #333; font-weight: 700; font-size: 14px }
+
+.quick_register_frame { display: inline-block; padding: 10px 15px; border-radius: 5px; background: #ffecb3 }
+.user_quickregister_finished_frame { margin: auto; padding: 50px 15px 35px; max-width: 55pc; text-align: center }
+.user_quickregister_finished_frame h2 { margin-top: 15px; font-size: 24px }
+.user_quickregister_finished_frame img { width: 100px }
+.user_quickregister_finished_frame span { color: #454545; font-size: 16px }
+.user_quickregister_finished_frame hr { margin-top: 20px; margin-bottom: 20px; max-width: 800px }
+.user_quickregister_finished_frame .x_password { display: inline-block; margin-left: 5px; color: #009688; font-weight: 700; font-size: 20px }
+.user_quickregister_finished_frame .x_login_btn { display: inline-block; padding: 10px 15px; border-radius: 5px; background: #2196f3; color: #fff; font-size: 14px }
+.user_quickregister_finished_frame p { color: #555 }
