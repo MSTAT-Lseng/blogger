@@ -12,6 +12,7 @@ if ($pre_rank == "1") {
     }
 }
 $pre_content_html = ForumBBCodeParser($pre_content);
+$page_title_tab = addslashes(html_entity_decode($pre_title, ENT_QUOTES));
 $html .= <<<HTML
 <div class="forum_view_box">
 <h2 class="forum_view_title">{$pre_title}</h2>

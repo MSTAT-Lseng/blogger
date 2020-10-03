@@ -62,6 +62,22 @@ $html .= <<<HTML
 <td>点击跳转 <a href="http://www.baidu.com">百度一下</a></td>
 </tr>
 <tr>
+<td>[center]居中文本[/center]</td>
+<td>在此标签下的内容将会被置于页面中间。</td>
+<td><div class="bbcode_center">居中文本</div></td>
+</tr>
+<tr class="x_highlight">
+<td>[right]居右文本[/right]</td>
+<td>在此标签下的内容将会被置于页面右侧。</td>
+<td><div class="bbcode_right">居右文本</div></td>
+</tr>
+<tr>
+<td>[width=500]最大宽度[/center]</td>
+<td>在此标签内的信息会被限制最大宽度。<br>如果设备的宽度大于设定的宽度，那么元素内的信息会被限制到设定的宽度。
+<b><br>如果设备的宽度小于设定的宽度，那么元素内的信息会被适应到设备的宽度，而不是设定的宽度。
+<br>单位：px</b></td>
+<td></td>
+</tr>
 </table>
 </div>
 <h2 class="x_h2_margin">特殊代码标记</h2>
