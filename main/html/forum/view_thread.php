@@ -14,6 +14,9 @@ if ($pre_rank == "1") {
 $pre_content_html = ForumBBCodeParser($pre_content);
 $page_title_tab = addslashes(html_entity_decode($pre_title, ENT_QUOTES));
 $html .= <<<HTML
+<script type="text/javascript">
+document.title = "{$page_title_tab}";
+</script>
 <div class="forum_view_box">
 <h2 class="forum_view_title">{$pre_title}</h2>
 <div class="forum_content_frame">

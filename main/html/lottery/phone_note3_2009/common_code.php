@@ -3,7 +3,7 @@
 function getContent()
 {
     $content = <<<HTML
-<span id="lottery_name">抽奖名称：红米Note3(全网通2+16)*1</span>
+<span id="lottery_name">抽奖名称：红米Note3(全网通3+32)*1</span>
 <h3 class="lottery_part_title">抽奖内容</h3>
 <div class="content_scroll">
 <div class="lottery_main_content_framework">
