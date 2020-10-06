@@ -11,7 +11,7 @@ function getContent()
 <hr>
 <img src="https://attach.bbs.miui.com/common/a8/common_308_phone.png?Td1" alt="红米Note 3">
 <h3 class="x_title">红米Note 3</h3>
-<span>硬件 金色 2+16（一个）</span>
+<span>硬件 金色 3+32（一个）</span>
 </div>
 <div class="lottery_other_content_framework">
 <h3>附赠</h3>
@@ -34,19 +34,11 @@ function getContent()
 <h3>MIUI11</h3>
 <span style="color: #555;">软件 一个 <br>V11.0.2.0（Android 7.0）<br>&nbsp;</span>
 </div>
-<div class="lottery_other_content_framework">
-<h3>可选附随</h3>
-<hr>
-<img src="https://cdn.cnbj1.fds.api.mi-img.com/middle.community.vip.bkt/vip1569234010761#vipAccount-img" alt="小米圈铁耳机Pro" width="150" height="150">
-<h3>小米圈铁耳机Pro</h3>
-<span style="color: #555;">硬件 一个 ¥60</span>
-</div>
 </div>
 <h3 class="lottery_part_title">抽奖说明</h3>
 <ul style="color: #353535;">
 <li>抽奖日期截止到 2020年9月10日。</li>
 <li><span style="color: red;">本次抽奖赠送的软件在附随赠送的SD卡中，软件副本不允许拷贝或售卖给他人。</span></li>
-<li><span style="color: green;">如果您选择了可选附随产品，则需要支付标注的价格后才能领取。</span></li>
 <li><span style="color: blue;">不承担全部邮费，不支持港澳台地区。</span></li>
 <li><span style="color: #ff5722;">如果中奖用户3日之内未获得沟通，则会重新开启抽奖程序。</span></li>
 </ul>
