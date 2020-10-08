@@ -21,6 +21,7 @@ if (isset($_GET['type'])) {
             @(require 'css/about.css');
             @(require 'css/feedback.css');
             @(require 'css/api.css');
+            @(require 'css/lottery.css');
             break;
         case 'js':
             header('content-type: application/x-javascript; charset=utf-8');
