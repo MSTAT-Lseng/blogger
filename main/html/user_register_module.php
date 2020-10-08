@@ -1,7 +1,24 @@
 <?php
+if (allow_quickregister_permission) {
+    // 快速注册相关提示
+    $quick_register_hint = <<<HTML
+
+
+<div class="quick_register_frame">
+使用快速注册功能，无需输入复杂的信息，只需要邮箱即可。<a href="javascript:quickregister();">立即使用 ››</a>
+</div>
+<script type="text/javascript">
+function quickregister(){var a=prompt("请输入你最常使用的邮箱");if(a!=null&&a!=""){window.location.href=SITE_URL+"user/register/?mode=quick&email="+a}}
+</script>
+
+HTML;
+} else {
+    // 不允许使用快速注册
+    $quick_register_hint = "";
+}
 $html .= <<<HTML
 <div class="user_register_frame">
-<div class="user_register_module">
+<div class="user_register_module">{$quick_register_hint}
 <h2>欢迎，新朋友！</h2>
 <span>注册MX Blogger账号，和小伙伴一起交流，共同成长。</span>
 <div></div>
