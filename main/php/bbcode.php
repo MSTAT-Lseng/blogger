@@ -43,8 +43,18 @@ function ForumBBCodeParser($value = '')
     // iframe转换
     $parser_builder = new JBBCode\CodeDefinitionBuilder('iframe', '<iframe src="' . site_url . 'addon/iframe_runner.php?u={param}" class="bbcode_iframe">无法运行该iframe</iframe>');
     $parser_object->addCodeDefinition($parser_builder->build());
+    // 居中转换
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('center', '<div class="bbcode_center">{param}</div>');
+    $parser_object->addCodeDefinition($parser_builder->build());
+    // 居右转换
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('right', '<div class="bbcode_right">{param}</div>');
+    $parser_object->addCodeDefinition($parser_builder->build());
     // 引用转换
     $parser_builder = new JBBCode\CodeDefinitionBuilder('quote', '<blockquote>{param}</blockquote>');
+    $parser_object->addCodeDefinition($parser_builder->build());
+    // 内容宽度转换
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('width', '<div style="max-width: 100%; width: {option}px">{param}</div>');
+    $parser_builder->setUseOption(true);
     $parser_object->addCodeDefinition($parser_builder->build());
     // 纯文本转换
     $parser_builder = new JBBCode\CodeDefinitionBuilder('pre', '<pre>{param}</pre>');
