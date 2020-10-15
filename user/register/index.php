@@ -50,13 +50,13 @@ if ($base_user->islogin()) {
                         $base->requireHtmlFrame($html, true, true);
                     }
                 }
+            } else {
+                $html .= (new failedModule())->create('用户注册出错', '提交的信息不合法，无法完成校验。');
+                $base->requireHtmlFrame($html, true, true);
             }
         } else {
-            $html .= (new failedModule())->create('用户注册出错', '提交的信息不合法，无法完成校验。');
+            @(require '../../main/html/user_register_module.php');
             $base->requireHtmlFrame($html, true, true);
         }
-    } else {
-        @(require '../../main/html/user_register_module.php');
-        $base->requireHtmlFrame($html, true, true);
     }
 }
