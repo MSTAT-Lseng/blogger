@@ -38,8 +38,8 @@ if ($pre_browse->num_rows > 0) {
     if ($pre_browse_obj->item == "null") {
         $html .= "<div class=\"topic_item_empty\">创建者还没有添加条目<br>您可以先收藏话题订阅，然后等待创建者添加条目</div>";
     } else {
-        // 去掉开头标识符 “0,”
-        $pre_browse_item = str_replace("0,", "", $pre_browse_obj->item);
+        // 去掉开头标识符 “0xtp,”
+        $pre_browse_item = str_replace("0xtp,", "", $pre_browse_obj->item);
         $pre_browse_item = explode(",", $pre_browse_item);
         $pre_item_dark = "#f5f5f5";
         $html .= "<h3>收录帖子 <small>（共 " . sizeof($pre_browse_item) . " 条）</small></h3>\n<div class=\"topic_item_panel\">\n<ul>\n";

@@ -59,6 +59,8 @@ if ($list_obj->num_rows > 0) {
 </li>
 
 HTML;
+            $list_num = $list_num + 1;
+        }
     }
     $html .= "</ul>";
 } else {

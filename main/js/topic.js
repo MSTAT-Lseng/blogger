@@ -69,7 +69,7 @@ function ft_change_deleteItem(b, a) {
 };
 
 function ft_change_makeArr(b, c) {
-	var a = "0";
+	var a = "0xtp";
 	$("." + c).each(function() {
 		a += "," + $(this).text()
 	});

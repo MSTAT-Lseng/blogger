@@ -44,8 +44,8 @@ if ($pre_browse->num_rows > 0) {
     if ($pre_browse_obj->item == "null") {
         $html .= "<div class=\"topic_change_main_empty\">还没有条目记录<br>请从上方添加一条记录到此处</div>";
     } else {
-        // 去掉开头标识符 “0,”
-        $pre_browse_item = str_replace("0,", "", $pre_browse_obj->item);
+        // 去掉开头标识符 “0xtp,”
+        $pre_browse_item = str_replace("0xtp,", "", $pre_browse_obj->item);
         $pre_browse_item = explode(",", $pre_browse_item);
         foreach ($pre_browse_item as $value) {
             $pre_item_obj_title = $base_forum->getThreadContent($value)['title'];
