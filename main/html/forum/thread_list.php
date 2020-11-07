@@ -33,6 +33,7 @@ if ($query_page == 1) {
     $query_item_start = ($query_page - 1) * 25;
     $query_item_end = $query_item_start + 25;
 }
+$list_num = 0;
 $last_page = $query_page - 1;
 $next_page = $query_page + 1;
 $all_page = ceil($base_forum->getNewThreadId() / 25);
@@ -40,14 +41,15 @@ $list_obj = $base_sql->queryData($base_sql->table_forum, "ORDER BY `{$base_sql->
 if ($list_obj->num_rows > 0) {
     $html .= "<ul>\n";
     while ($a = $list_obj->fetch_assoc()) {
-        $user_obj = $base_user->user_info_array($a['uid']);
-        $user_avatar = $base_user->format_userinfo('avatar', $user_obj['avatar']);
-        $tid_obj = $a['id'];
-        $title_obj = htmlentities($a['title'], ENT_QUOTES, 'utf-8');
-        $user_uid = $user_obj['uid'];
-        $user_name = $base_user->format_userinfo('name', $user_obj['name']);
-        $thread_date = $a['ctime'];
-        $html .= <<<HTML
+        if ($list_num < 25) {
+            $user_obj = $base_user->user_info_array($a['uid']);
+            $user_avatar = $base_user->format_userinfo('avatar', $user_obj['avatar']);
+            $tid_obj = $a['id'];
+            $title_obj = htmlentities($a['title'], ENT_QUOTES, 'utf-8');
+            $user_uid = $user_obj['uid'];
+            $user_name = $base_user->format_userinfo('name', $user_obj['name']);
+            $thread_date = $a['ctime'];
+            $html .= <<<HTML
 <li>
 <div class="x_avatar"><img src="{$user_avatar}" title="用户头像"></div>
 <div class="x_info">
