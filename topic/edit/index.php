@@ -59,7 +59,7 @@ if (isset($_GET['hid'])) {
                                 // 初步内容过滤
                                 // 打印成数组
                                 $pre_item = explode(",", $pre_item);
-                                $pre_item_packed = "0";
+                                $pre_item_packed = "0xtp";
                                 $pre_item_num = 0;
                                 foreach ($pre_item as $value) {
                                     // 如果是0或条目已经达到100个则跳过
