@@ -1,6 +1,6 @@
 <?php
 @(require '../../config.php');
-$page_title = "回复帖子";
+$page_title = "回复文章";
 $root_path = "../../";
 @(require '../../main/php/base.php');
 @(require '../../main/php/user.php');
@@ -18,7 +18,7 @@ if (isset($_POST['tid'], $_POST['reply'])) {
     }
     $pre_reply_format = htmlentities($pre_reply, ENT_QUOTES, 'utf-8');
     $submit_failed = "呜呜呜... 传送员开小差了，请稍后重试~";
-    $submit_succeed = '<a href="../?tid=' . $pre_tid . '">点击这里</a> 回到帖子。下拉查看回复。' . "\n<br><br>" . '<span>提示：回复不可以被修改或私自删除，请勿发表不良评论信息。</span>';
+    $submit_succeed = '<a href="../?tid=' . $pre_tid . '">点击这里</a> 回到文章。下拉查看回复。' . "\n<br><br>" . '<span>提示：回复不可以被修改或私自删除，请勿发表不良评论信息。</span>';
     if ($base_user->islogin()) {
         if ($str_util->checkLength($pre_reply, 1, 5000)) {
             if ($base_forum->tidExists($pre_tid)) {

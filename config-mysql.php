@@ -15,8 +15,8 @@ $config_version = 100;
 if ($can_config) {
   if ($config_version < 101) {
     // 新建数据表
-    // 主站主页的聚焦区域数据存储
-    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_mainfocus`( `type` TINYTEXT NOT NULL, `title` TEXT NOT NULL, `img` TEXT NOT NULL, `link` TEXT NOT NULL, `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, `id` INT UNSIGNED NOT NULL AUTO_INCREMENT, PRIMARY KEY(id) ) ENGINE = MyISAM COMMENT = '主站聚焦模块数据';");
+    // 预览主页的聚焦区域数据存储
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_mainfocus`( `type` TINYTEXT NOT NULL, `title` TEXT NOT NULL, `img` TEXT NOT NULL, `link` TEXT NOT NULL, `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, `id` INT UNSIGNED NOT NULL AUTO_INCREMENT, PRIMARY KEY(id) ) ENGINE = MyISAM COMMENT = '预览聚焦模块数据';");
     // 用户系统数据表
     $sql->query("CREATE TABLE `blogger`.`$base_sql->table_user`( `uid` INT UNSIGNED NOT NULL AUTO_INCREMENT, `name` TINYTEXT NOT NULL, `password` TINYTEXT NOT NULL, `mail` TINYTEXT NOT NULL, `avatar` TEXT NOT NULL, `sign` TEXT NOT NULL, `level` INT NOT NULL DEFAULT '1',
       `sex` INT NOT NULL DEFAULT '0', `qq` TINYTEXT NOT NULL, `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, `locked` INT NOT NULL DEFAULT '1', PRIMARY KEY(uid) ) ENGINE = InnoDB COMMENT = '用户系统数据';");
@@ -27,11 +27,11 @@ if ($can_config) {
     // 用户站内邮件系统数据表
     $sql->query("CREATE TABLE `blogger`.`$base_sql->table_usermail`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '邮件ID', `send_uid` INT NOT NULL COMMENT '发送UID', `uid` INT NOT NULL COMMENT '接收UID', `title` TINYTEXT NOT NULL COMMENT '标题', `content` TEXT NOT NULL COMMENT '内容',
       `read` INT NOT NULL DEFAULT '0' COMMENT '已读状态', `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '提交时间', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '用户站内邮件系统数据表';");
-    // 社区帖子信息表
-    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_forum`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '帖子的ID', `uid` INT NOT NULL COMMENT '发帖用户的UID', `title` TINYTEXT NOT NULL COMMENT '帖子标题', `content` MEDIUMTEXT NOT NULL COMMENT '帖子内容', `rank` INT NOT NULL COMMENT '帖子推荐等级',
-      `ctime` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP COMMENT '帖子创建时间', `locked` INT NOT NULL DEFAULT '0' COMMENT '是否被锁定', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '社区帖子信息表';");
-    // 社区回复数据表
-    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_forum_reply`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '回复ID', `tid` INT NOT NULL COMMENT '帖子TID', `uid` INT NOT NULL COMMENT '用户UID', `rid` INT NOT NULL COMMENT '父级回复ID', `content` TEXT NOT NULL COMMENT '回复内容',
+    // 博客文章信息表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_forum`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '文章的ID', `uid` INT NOT NULL COMMENT '发帖用户的UID', `title` TINYTEXT NOT NULL COMMENT '文章标题', `content` MEDIUMTEXT NOT NULL COMMENT '文章内容', `rank` INT NOT NULL COMMENT '文章推荐等级',
+      `ctime` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP COMMENT '文章创建时间', `locked` INT NOT NULL DEFAULT '0' COMMENT '是否被锁定', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '博客文章信息表';");
+    // 博客回复数据表
+    $sql->query("CREATE TABLE `blogger`.`$base_sql->table_forum_reply`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '回复ID', `tid` INT NOT NULL COMMENT '文章TID', `uid` INT NOT NULL COMMENT '用户UID', `rid` INT NOT NULL COMMENT '父级回复ID', `content` TEXT NOT NULL COMMENT '回复内容',
       `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '回复时间', `locked` INT NOT NULL DEFAULT '0' COMMENT '是否被锁定', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '论坛回复系统数据表';");
     // 用户收藏系统数据表
     $sql->query("CREATE TABLE `blogger`.`$base_sql->table_collect`( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '收藏ID', `uid` INT NOT NULL COMMENT '用户UID', `type` TINYTEXT NOT NULL COMMENT '收藏类型', `info` TINYTEXT NOT NULL COMMENT '收藏信息', `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '收藏时间',
@@ -50,7 +50,7 @@ if ($can_config) {
       `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '条目创建时间', `locked` INT NOT NULL DEFAULT '0' COMMENT '是否锁定', PRIMARY KEY(`id`) ) ENGINE = InnoDB COMMENT = '微百科数据表';");
 
     // 插入初始数据
-    // 主站主页的聚焦区域数据存储
+    // 预览主页的聚焦区域数据存储
     $sql_default_main_focus_data = "INSERT INTO `$base_sql->table_mainfocus` (`type`, `title`, `img`, `link`, `ctime`, `id`) VALUES ('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL),
     ('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL),('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL),
     ('vbaike', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL), ('topic', '占位条目', 'main/img/img-err.png', '#', CURRENT_TIMESTAMP, NULL),
@@ -58,11 +58,17 @@ if ($can_config) {
     $sql->query($sql_default_main_focus_data);
     $sql->query("INSERT INTO `$base_sql->table_mainfocus`( `type`, `title`, `img`, `link`, `ctime`, `id` ) VALUES( 'topic_recommend', '未设定', '../main/img/topic_default.png', '#', CURRENT_TIMESTAMP, NULL )");
     configVersion102($sql, $base_sql);
+    configVersion105($sql, $base_sql);
     echo "<small>初次配置数据库动作已经执行。</small>";
   } else {
+    $echo_update_hint = "<small>从版本 " . $config_version . " 升级至版本 105 所需的数据表配置成功。</small>";
     if ($config_version > 100 && $config_version < 102) {
       configVersion102($sql, $base_sql);
-      echo "<small>从版本 " . $config_version . " 升级至版本 102 所需的数据表配置成功。</small>";
+      configVersion105($sql, $base_sql);
+      echo $echo_update_hint;
+    } else if ($config_version >= 102 && $config_version < 105) {
+      configVersion105($sql, $base_sql);
+      echo $echo_update_hint;
     }
   }
 } else {
@@ -75,4 +81,11 @@ function configVersion102($sql, $base_sql)
   // 配置抽奖数据表
   $sql->query("CREATE TABLE `blogger`.`$base_sql->table_lottery_info` ( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '抽奖ID' , `uid` INT NOT NULL COMMENT '抽奖人UID' , `lotteryid` INT NOT NULL COMMENT '奖品ID' , `ctime` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP COMMENT '抽奖时间' , `contact` TEXT NOT NULL COMMENT '联系方式' ,
     PRIMARY KEY (`id`) ) ENGINE = InnoDB COMMENT = '抽奖信息数据表';");
+}
+
+function configVersion105($sql, $base_sql)
+{
+    // 配置了 1.0.5 版本所需要的数据库升级
+    // 配置博客文章头图表
+    $sql->query("ALTER TABLE `{$base_sql->table_forum}` ADD `image` TINYTEXT NOT NULL AFTER `locked`;");
 }

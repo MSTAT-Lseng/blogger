@@ -19,11 +19,11 @@ if (isset($_GET['tid'])) {
         if ($base_forum->tidExists($pre_tid)) {
             // 是否已经收藏
             if (collect_exist($base_sql, $pre_uid, "thread", $pre_tid)) {
-                $html .= (new PromptModule())->create('提示', '您已经收藏过本帖子，是否取消收藏？<br><br><a href="../uncollect/?tid=' . $pre_tid . '" class="button_grey_small">取消收藏帖子</a>');
+                $html .= (new PromptModule())->create('提示', '您已经收藏过本文章，是否取消收藏？<br><br><a href="../uncollect/?tid=' . $pre_tid . '" class="button_grey_small">取消收藏文章</a>');
                 $base->requireHtmlFrame($html, true, true);
             } else {
                 if (collect_data($base_sql, $pre_uid, 'thread', $pre_tid)) {
-                    $html .= (new PromptModule())->create('收藏成功', '在个人主页-&gt;收藏导航中可找到<a href="../../user/collect/thread/?' . $pre_uid . '">收藏的帖子</a>。');
+                    $html .= (new PromptModule())->create('收藏成功', '在个人主页-&gt;收藏导航中可找到<a href="../../user/collect/thread/?' . $pre_uid . '">收藏的文章</a>。');
                     $base->requireHtmlFrame($html, true, true);
                 } else {
                     $html .= (new failedModule())->create('提示', '收藏时出现网络问题，请稍后重试~');

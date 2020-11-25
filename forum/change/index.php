@@ -1,6 +1,6 @@
 <?php
 @(require '../../config.php');
-$page_title = "修改帖子 - " . site_name_cn;
+$page_title = "修改文章 - " . site_name_cn;
 $root_path = "../../";
 @(require '../../main/php/base.php');
 @(require '../../main/php/user.php');
@@ -20,7 +20,7 @@ if (isset($_GET['tid'])) {
         if ($base_forum->tidExists($pre_tid)) {
             $pre_thread_uid = $base_forum->getThreadContent($pre_tid)['uid'];
             /* 是否可以更改
-             * 条件1：帖子是用户自己发表的
+             * 条件1：文章是用户自己发表的
              * 条件2：管理员或站长
              * 以上两个条件其中一项满足就可更改
              */
@@ -28,7 +28,7 @@ if (isset($_GET['tid'])) {
                 // 是否是确认操作
                 if (isset($_POST['content'])) {
                     // 修改操作
-                    if ($base_forum->changeThread($pre_tid, $_POST['content'])) {
+                    if ($base_forum->changeThread($pre_tid, $_POST['content'], $_POST['art_image'])) {
                         header('location:' . forum_url . '?tid=' . $pre_tid);
                     } else {
                         $html .= (new failedModule())->create('提示', '非常抱歉，更新内容时出现网络问题，请稍后重试...');
@@ -40,7 +40,7 @@ if (isset($_GET['tid'])) {
                     $base->requireHtmlFrame($html, true, true);
                 }
             } else {
-                $html .= (new failedModule())->create('提示', '非常抱歉，您没有权限更改本帖子...');
+                $html .= (new failedModule())->create('提示', '非常抱歉，您没有权限更改本文章...');
                 $base->requireHtmlFrame($html, true, true);
             }
         } else {

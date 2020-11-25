@@ -10,11 +10,11 @@ define('site_name_cn', '萌新 Blogger');
 define('site_name_en', 'MX Blogger');
 
 // 变量定义
-define('allowed_max_delete_tid', 100); // 容许的最大帖子删除数量，如果删除的帖子总和超过此数值，请适量增加，过大会造成性能问题。如果不修改可能造成 Bug。
+define('allowed_max_delete_tid', 100); // 容许的最大文章删除数量，如果删除的文章总和超过此数值，请适量增加，过大会造成性能问题。如果不修改可能造成 Bug。
 
 // url 定义
 define('site_domain', '127.0.0.1');
-define('site_url', 'http://127.0.0.1/htdocs/blogger/'); // 请按照需要修改此配置
+define('site_url', 'http://127.0.0.1/blogger/'); // 请按照需要修改此配置
 define('vbaike_url', site_url . 'vbaike/');
 define('forum_url', site_url . 'forum/');
 define('topic_url', site_url . 'topic/');
@@ -28,12 +28,14 @@ define('lottery_url', site_url . 'lottery/');
 define('visitors_uid', 2); // 访客账户 UID。
 define('allow_visitors_permission', true); // 是否允许访客账号发布信息
 define('allow_quickregister_permission', true); // 是否允许快速注册选项
+define('show_new_userregister', false); // 是否在预览最近动态显示新注册用户
+define('use_legacy_default', false); // 是否使用旧的默认首页（即预览页为首页）
+define('allow_admin_publish_only', true); // 仅允许管理员发布文章和创建话题订阅
 
 // version 定义
-define('app_version_code', '104');
-define('app_version_name', 'v1.0.4');
+define('app_version_code', '105');
+define('app_version_name', 'v1.0.5');
 define('app_version_type', 'stable');
-define('rating_management_version', 'v1.0.0');
 
 // copyright 定义
 define('copyright', '© 2019-2020 MSTAT / 过气萌新 / Blogger-PROJECT, some rights reserved.');

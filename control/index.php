@@ -116,7 +116,7 @@ if ($base_user->islogin()) {
                             $pre_task_tid_locked = $base_forum->threadIsLocked($base_forum->getThreadContent($pre_task_tid)['locked']);
                             if ($pre_task_tid_locked) {
                                 if ($base_forum->unlockThread($pre_task_tid)) {
-                                    $html .= (new failedModule())->create('提示', '帖子已被解锁，可以正常浏览。');
+                                    $html .= (new failedModule())->create('提示', '文章已被解锁，可以正常浏览。');
                                     $base->requireHtmlFrame($html, true, true);
                                 } else {
                                     $html .= (new failedModule())->create('提示', '操作时出现网络问题，请稍后重试。');
@@ -124,7 +124,7 @@ if ($base_user->islogin()) {
                                 }
                             } else {
                                 if ($base_forum->lockThread($pre_task_tid)) {
-                                    $html .= (new failedModule())->create('提示', '帖子已被锁定，暂时无法继续浏览。');
+                                    $html .= (new failedModule())->create('提示', '文章已被锁定，暂时无法继续浏览。');
                                     $base->requireHtmlFrame($html, true, true);
                                 } else {
                                     $html .= (new failedModule())->create('提示', '操作时出现网络问题，请稍后重试。');
@@ -132,14 +132,14 @@ if ($base_user->islogin()) {
                                 }
                             }
                         } else {
-                            $html .= (new failedModule())->create('提示', '未在数据库中找到要操作的帖子...');
+                            $html .= (new failedModule())->create('提示', '未在数据库中找到要操作的文章...');
                             $base->requireHtmlFrame($html, true, true);
                         }
                     } else {
                         if (isset($_POST['user_delete_thread'], $_POST['uid'])) {
                             $pre_task_uid = $_POST['uid'];
                             if ($base_forum->clearUserThread($pre_task_uid)) {
-                                $html .= (new failedModule())->create('提示', '已清除该用户的全部帖子。');
+                                $html .= (new failedModule())->create('提示', '已清除该用户的全部文章。');
                                 $base->requireHtmlFrame($html, true, true);
                             } else {
                                 $html .= (new failedModule())->create('提示', '操作时出现网络问题，请稍后重试。');
