@@ -15,7 +15,7 @@ if (isset($_GET['tid'])) {
     // 用户是否登录
     if ($base_user->islogin()) {
         $pre_uid = $base_user->get_loginuid();
-        // 是否收藏过帖子
+        // 是否收藏过文章
         if (collect_exist($base_sql, $pre_uid, "thread", $pre_tid)) {
             if (delete_collect($base_sql, $pre_uid, 'thread', $pre_tid)) {
                 $html .= (new PromptModule())->create('取消收藏成功', '收藏记录已被删除，取消收藏成功。');
@@ -25,7 +25,7 @@ if (isset($_GET['tid'])) {
                 $base->requireHtmlFrame($html, true, true);
             }
         } else {
-            $html .= (new failedModule())->create('提示', '您还没有收藏过该帖子~');
+            $html .= (new failedModule())->create('提示', '您还没有收藏过该文章~');
             $base->requireHtmlFrame($html, true, true);
         }
     } else {

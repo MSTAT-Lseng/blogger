@@ -2,10 +2,10 @@
 $siteurl = site_url;
 $html .= <<<HTML
 <div class="api_frame">
-<h2>获取首页聚焦数据</h2>
+<h2>获取预览聚焦数据</h2>
 <hr>
 <h3>1. 对应位置</h3>
-该数据对应的位置为<b style="color: #e53935;">主站首页的“百科条目”和“话题订阅”区域的10组数据</b>。
+该数据对应的位置为<b style="color: #e53935;">预览预览的“百科条目”和“话题订阅”区域的10组数据</b>。
 <h3>2. 使用方式</h3>
 <pre class="api_simple_code">
 {$siteurl}api/get_main_focus/<span style="color: #e53935;">?require=latest</span><span style="color: #388e3c;">&code=<i>random</i></span>
