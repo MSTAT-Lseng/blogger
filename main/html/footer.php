@@ -4,7 +4,7 @@
 <div class="footer_hr"></div>
 <div id="footer_link">
 <span>相关服务：</span>
-<a href="<?php echo lottery_url; ?>">Blogger 抽奖</a>
+<a href="<?php echo lottery_url; ?>">抽奖定制</a>
 <br>
 <span>链接：</span>
 <a href="https://cloud.tencent.com/">腾讯云</a>

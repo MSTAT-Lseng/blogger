@@ -5,7 +5,7 @@ $html .= <<<HTML
 
 <div class="user_main_thread">
 <div class="user_main_thread_left">
-<h2>帖子收藏</h2>
+<h2>文章收藏</h2>
 HTML;
 if ($thread_collect_obj->num_rows > 0) {
     $html .= "<ul>\n";
@@ -37,7 +37,7 @@ HTML;
     }
     $html .= "</ul>\n";
 } else {
-    $html .= "<div class=\"user_main_thread_empty\" style=\"margin-top: 10px\">还没有收藏过帖子</div>";
+    $html .= "<div class=\"user_main_thread_empty\" style=\"margin-top: 10px\">还没有收藏过文章</div>";
 }
 $html .= <<<HTML
 

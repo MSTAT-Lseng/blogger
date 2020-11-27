@@ -22,7 +22,7 @@ class failedModule
 <h2>{$title}</h2>
 <span>{$msg}</span>
 <div class="failed_module_options">
-<a href="{$this->siteurl}">返回主站</a><span> 或 </span><a href="javascript:history.back();">返回上一页</a>
+<a href="{$this->siteurl}">返回博客板块</a><span> 或 </span><a href="javascript:history.back();">返回上一页</a>
 </div>
 </div>
 </div>

@@ -15,5 +15,5 @@ if ($user_thread_preview_obj->num_rows > 0) {
     }
     $html .= "</ul>\n<div style=\"text-align: right; margin-top: 5px\"><a href=\"{$user_options_thread}\">查看全部 ››</a></div>\n";
 } else {
-    $html .= "<span class=\"forum_user_preview_empty\" style=\"padding-top: 7.5px; display:inline-block\">该用户还没有发布过帖子</span>";
+    $html .= "<span class=\"forum_user_preview_empty\" style=\"padding-top: 7.5px; display:inline-block\">该用户还没有发布过文章</span>";
 }

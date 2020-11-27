@@ -3,7 +3,7 @@ $siteurl = site_url;
 $html .= <<<HTML
 <div class="forum_bbcode_guide">
 <h2>{$page_title}</h2>
-<span>通过使用BBCode代码为你的帖子和部分信息添加更多元素</span>
+<span>通过使用BBCode代码为你的文章和部分信息添加更多元素</span>
 <div>
 <table class="x_common_code">
 <tr class="x_highlight x_header">
@@ -84,12 +84,12 @@ $html .= <<<HTML
 <span>更多元的富媒体标记，拓展页面所展示的信息。但也可能有一定的兼容性问题。</span>
 <h3>插入视频</h3>
 <div class="x_code_frame"><pre>[video]../../main/media/simple-movie.mp4[/video]</pre></div>
-<span class="x_span">可在帖子中插入视频标签。<br>
+<span class="x_span">可在文章中插入视频标签。<br>
 请尽量插入格式为 MP4 的视频直链，这样能够兼容更多的浏览器。<br><br></span>
 <video src="../../main/media/simple-movie.mp4" class="bbcode_video" controls="controls">视频资源无法播放。</video>
 <h3>插入音乐</h3>
 <div class="x_code_frame"><pre>[music]../../main/media/windows-start.wav[/music]</pre></div>
-<span class="x_span">可在帖子中插入音频。<br>
+<span class="x_span">可在文章中插入音频。<br>
 请尽量插入格式为 MP3 的音频链接，这样能够兼容更多的浏览器。<br><br></span>
 <audio src="../../main/media/windows-start.wav" controls="controls">无法播放音频。</audio>
 <h3>插入网易云音乐</h3>
@@ -99,7 +99,7 @@ $html .= <<<HTML
 <iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=86 src="https://music.163.com/outchain/player?type=2&id=26114641&auto=1&height=66"></iframe>
 <h3>插入iframe</h3>
 <div class="x_code_frame"><pre>[iframe]http://www.baidu.com[/iframe]</pre></div>
-<span class="x_span">iframe可以让你在帖子中嵌入另一个网页。<br>
+<span class="x_span">iframe可以让你在文章中嵌入另一个网页。<br>
 由于安全问题，需要经过用户确认后才可以运行iframe指向的页面。<br>
 提示：链接不支持任何特殊字符，推荐使用 <a href="http://sina.lt/" target="_blank">sina.lt</a> 压缩网址后再插入。<br><br></span>
 <iframe src="{$siteurl}addon/iframe_runner.php?u=http%3a%2f%2fwww.baidu.com" class="bbcode_iframe">无法运行该iframe</iframe>

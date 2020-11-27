@@ -49,7 +49,7 @@ $html .= <<<HTML
 <img src="{$siteurl}main/img/document/user_settings_1.png" title="个人设置页面示例">
 <h3 id="user_level">用户等级</h3>
 <p>{$sitename_cn} 的用户系统将用户账户分为了14个等级，几个等级之间的权益有所区别，往往等级越高权力越大。</p>
-<img src="{$siteurl}main/img/document/user_level.png" title="分为禁言组、普通账户组、管理账户组和站长组。通过发送有效帖子升级账户等级。">
+<img src="{$siteurl}main/img/document/user_level.png" title="分为禁言组、普通账户组、管理账户组和站长组。通过发送有效文章升级账户等级。">
 <h3 id="user_friends">用户好友</h3>
 <p>{$sitename_cn} 提供了方便的好友关注功能，只需要进行简单的操作，你就能关注你感兴趣的站内好友。<br>
 通过任何一种方式进入目标关注的个人主页后，只需要点击 “关注用户” 按钮就可以关注该用户。</p>

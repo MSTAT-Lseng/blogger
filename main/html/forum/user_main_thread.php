@@ -4,7 +4,7 @@ $html .= <<<HTML
 
 <div class="user_main_thread">
 <div class="user_main_thread_left">
-<h2>社区帖子</h2>
+<h2>博客文章</h2>
 
 HTML;
 if ($user_thread_obj->num_rows > 0) {
@@ -30,7 +30,7 @@ HTML;
     }
     $html .= "</ul>\n";
 } else {
-    $html .= "<div class=\"user_main_thread_empty\">该用户还没有发布过帖子</div>\n";
+    $html .= "<div class=\"user_main_thread_empty\">该用户还没有发布过文章</div>\n";
 }
 $html .= <<<HTML
 
@@ -43,6 +43,6 @@ $html .= <<<HTML
 </div>
 <div class="clear"></div>
 </div>
-<script type="text/javascript">document.title = "{$plain_user_name}的帖子";</script>
+<script type="text/javascript">document.title = "{$plain_user_name}的文章";</script>
 HTML
 ;

@@ -1,5 +1,5 @@
 <?php
-$new_thread_obj = $base_sql->queryData($base_sql->table_forum, "ORDER BY `" . $base_sql->table_forum . "`.`id` DESC LIMIT 0, 5");
+$new_thread_obj = $base_sql->queryData($base_sql->table_forum, "ORDER BY `" . $base_sql->table_forum . "`.`id` DESC LIMIT 0, 9");
 $new_thread_dark = "#fff";
 $forumurl = forum_url;
 $siteurl = site_url;
@@ -32,5 +32,5 @@ HTML;
     }
     $html .= "</ul>\n<div class=\"mainfocus_hr\"></div>\n";
 } else {
-    $html .= "<span class=\"mainfocus_grey\">全站还没有发布的帖子，<a href=\"{$forumurl}create\">点击发帖</a>。</span>\n";
+    $html .= "<span class=\"mainfocus_grey\">全站还没有发布的文章，<a href=\"{$forumurl}create\">点击发帖</a>。</span>\n";
 }
