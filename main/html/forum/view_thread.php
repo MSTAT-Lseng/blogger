@@ -1,15 +1,18 @@
 <?php
 $x_local_thread_username = $base_user->format_userinfo('name', $pre_thread_user['name']);
 $x_local_thread_useravatar = $base_user->format_userinfo('avatar', $pre_thread_user['avatar']);
-// 帖子等级
+// 文章等级
 if ($pre_rank == "1") {
-    $x_local_thread_rankspan = '<span class="x_rank_excellent">社区推荐</span>';
+    $x_local_thread_rankspan = '<span class="x_rank_excellent">博客推荐</span>';
 } else {
     if ($pre_rank == "2") {
-        $x_local_thread_rankspan = '<span class="x_rank_official">官方帖子</span>';
+        $x_local_thread_rankspan = '<span class="x_rank_official">官方文章</span>';
     } else {
         $x_local_thread_rankspan = '';
     }
+}
+if ($pre_art_image != '') {
+    $pre_art_image_htmldata = '<img src="' . $pre_art_image . '" alt="文章头图" class="forum_view_art_title">';
 }
 $pre_content_html = ForumBBCodeParser($pre_content);
 $page_title_tab = addslashes(html_entity_decode($pre_title, ENT_QUOTES));
@@ -18,17 +21,20 @@ $html .= <<<HTML
 document.title = "{$page_title_tab}";
 </script>
 <div class="forum_view_box">
+{$pre_art_image_htmldata}
 <h2 class="forum_view_title">{$pre_title}</h2>
 <div class="forum_content_frame">
+<div class="forum_content_userbox">
 <div class="forum_content_left">
 <img src="{$x_local_thread_useravatar}" title="用户头像">
 </div>
 <div class="forum_content_right">
 <h3 class="x_username"><a href="../user/?{$pre_uid}">{$x_local_thread_username}</a> <span class="x_username_span"> - UID：{$pre_uid}</span></h3>
 <span class="x_info">{$pre_ctime} 发表 {$x_local_thread_rankspan}</span>
+</div>
+</div>
 <div class="x_thread">
 {$pre_content_html}
-</div>
 </div>
 </div>
 <div class="forum_share_frame">
@@ -40,7 +46,7 @@ $html .= <<<HTML
 <pre></pre>
 <img src="../main/img/forum_collect.png" title="加收藏"> <a href="collect?tid={$pre_tid}">加收藏</a>
 <img src="../main/img/forum_reedit.png" title="编辑"> <a href="change?tid={$pre_tid}">编辑</a>
-<img src="../main/img/forum_delete.png" title="删除帖子"> <a href="delete?tid={$pre_tid}">删除帖子</a>
+<img src="../main/img/forum_delete.png" title="删除文章"> <a href="delete?tid={$pre_tid}">删除文章</a>
 <img src="../main/img/forum_complaint.png" title="举报"> <a href="complaint?tid={$pre_tid}">举报</a>
 </div>
 <div class="forum_reply_frame">
@@ -107,7 +113,7 @@ HTML;
         }
     }
 } else {
-    $html .= "<span class=\"forum_reply_empty\">该帖子还没有回复，从下方建立第一条回复。</span>";
+    $html .= "<span class=\"forum_reply_empty\">该文章还没有回复，从下方建立第一条回复。</span>";
 }
 $html .= <<<HTML
 

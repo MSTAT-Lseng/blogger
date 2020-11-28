@@ -3,8 +3,8 @@
 <a href="<?php echo site_url; ?>" class="headerlogo"><?php echo site_name_cn; ?></a>
 <div class="headeritembox">
 <ul class="headeritem" id="headeritem-main">
-<li class="headeritemselect"><a href="<?php echo site_url; ?>">主站</a></li>
-<li><a href="<?php echo forum_url; ?>">社区</a></li>
+<li class="headeritemselect"><a href="<?php echo site_url; ?>?show_module=yes">预览</a></li>
+<li><a href="<?php echo forum_url; ?>">博客</a></li>
 <li><a href="<?php echo vbaike_url; ?>">微百科</a></li>
 <li><a href="<?php echo topic_url; ?>">话题</a></li>
 <li><a href="<?php echo talkgroup_url; ?>">讨论组</a></li>

@@ -58,7 +58,7 @@ HTML;
 <li><span id="mainbanner_simpleinfo2">创建您自己的目标或收视、游戏和其它进度，坚持完成和管理进度</span></li>
 <li><span id="mainbanner_simpleinfo3">建立兴趣小组、话题、百科等群组，和其它伙伴一起同步</span></li>
 <li><span id="mainbanner_simpleinfo4">发布长/短篇日志，记录自己的生活，共同分享乐趣</span></li>
-<li><span id="mainbanner_simpleinfo5">不断完善的知识库、帖子等信息等你探索和发现</span></li>
+<li><span id="mainbanner_simpleinfo5">不断完善的知识库、文章等信息等你探索和发现</span></li>
 </ul>
 HTML;
 }
@@ -72,7 +72,7 @@ if ($base_user->islogin()) {
     $html .= <<<HTML
 <div id="mainbanner_extra_controller">
 <ul>
-<li><a href="forum">浏览社区帖子 »</a></li>
+<li><a href="forum">浏览博客文章 »</a></li>
 <li><a href="user{$banner_userlink}">查看个人主页 »</a></li>
 <li><a href="user/send">发送新邮件 »</a></li>
 <li><a href="user/settings">个人设置 »</a></li>

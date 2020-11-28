@@ -11,7 +11,7 @@ $html .= <<<HTML
 <div class="x_left">
 <div class="x_bar">
 <span class="x_titlebar">分类</span>
-<a href="?type=forum&key={$pre_keyword_html}"><div class="x_selector">社区</div></a>
+<a href="?type=forum&key={$pre_keyword_html}"><div class="x_selector">博客</div></a>
 <a href="?type=topic&key={$pre_keyword_html}"><div class="x_selector">话题订阅</div></a>
 <a href="?type=vbaike&key={$pre_keyword_html}"><div class="x_selector">微百科</div></a>
 <a href="?type=tgroup&key={$pre_keyword_html}"><div class="x_selector">讨论组</div></a>
@@ -73,7 +73,7 @@ $html .= <<<HTML
 
 </div>
 <br>
-<span style="color: #555"><b>提示：</b>提交空搜索将跳转到主站</span>
+<span style="color: #555"><b>提示：</b>提交空搜索将跳转到预览</span>
 </div>
 <div class="clear"></div>
 </div>

@@ -54,7 +54,9 @@ $html .= <<<HTML
 
 HTML;
 @(require 'forum/main_new_thread.php');
-@(require 'main_new_user.php');
+if (show_new_userregister) {
+    @(require 'main_new_user.php');
+}
 if ($base_user->islogin()) {
     $user_uid = $base_user->get_loginuid();
 } else {
