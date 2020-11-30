@@ -56,7 +56,7 @@ class baseSql
 {
     var $sql_body;
     var $table_mainfocus = "main_focus";
-    // 主站首页聚焦模块所对应的数据库表名称
+    // 预览聚焦模块所对应的数据库表名称
     var $table_user = "user";
     // 用户系统存储表
     var $table_userforget = "forget";
@@ -66,9 +66,9 @@ class baseSql
     var $table_usermail = "user_mail";
     // 用户站内邮件系统数据表
     var $table_forum = "forum";
-    // 社区帖子信息表
+    // 博客文章信息表
     var $table_forum_reply = "forum_reply";
-    // 社区回复系统数据表
+    // 博客回复系统数据表
     var $table_collect = "collect";
     // 用户收藏系统
     var $table_complaint = "complaint";

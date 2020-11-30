@@ -1,18 +1,18 @@
 <?php
-// get_latest_tid：获取最新帖子tid
+// get_latest_tid：获取最新文章tid
 // base_forum 实体类
 function get_latest_tid($base_forum)
 {
     return $base_forum->getNewThreadId();
 }
 /**
- * 获得帖子信息流JSON封装
+ * 获得文章信息流JSON封装
  */
 class StreamJsonObject
 {
 }
 /**
- * 获得帖子信息流内容
+ * 获得文章信息流内容
  */
 class StreamContentObject
 {

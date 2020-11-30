@@ -20,7 +20,7 @@ function ft_create_avatarIndex_kl(b, a, c) {
 };
 
 function ft_change_itemInsert(b, d) {
-	100 < $("#" + b + " li").length ? alert("一个话题订阅最多能够绑定100个条目，目前已达上限。") : (b = '<div class="topic_change_insertPanel" onclick="ft_change_closeInsert();">\n<div class="x_content">\n<h2>插入条目</h2>\n<input type="text" placeholder="请输入帖子TID" id="topic_change_insertPanel_input">\n' + ("<a href=\"javascript:ft_change_scanner($('#topic_change_insertPanel_input').val(),'" + d + "', $('#topic_change_insertPanel_error'), '" + b + '\');" class="button_grey_small">插入</a>\n') + '<div style="color: red; padding-top: 10px" id="topic_change_insertPanel_error"></div>\n</div>\n', b += "</div>\n", $("body").append(b))
+	100 < $("#" + b + " li").length ? alert("一个话题订阅最多能够绑定100个条目，目前已达上限。") : (b = '<div class="topic_change_insertPanel" onclick="ft_change_closeInsert();">\n<div class="x_content">\n<h2>插入条目</h2>\n<input type="text" placeholder="请输入文章TID" id="topic_change_insertPanel_input">\n' + ("<a href=\"javascript:ft_change_scanner($('#topic_change_insertPanel_input').val(),'" + d + "', $('#topic_change_insertPanel_error'), '" + b + '\');" class="button_grey_small">插入</a>\n') + '<div style="color: red; padding-top: 10px" id="topic_change_insertPanel_error"></div>\n</div>\n', b += "</div>\n", $("body").append(b))
 }
 
 function ft_change_closeInsert() {
