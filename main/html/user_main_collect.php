@@ -31,7 +31,7 @@ HTML;
 }
 $html .= <<<HTML
 
-<h3 class="forum_user_preview_thread" style="border-bottom: 0">帖子收藏</h3>
+<h3 class="forum_user_preview_thread" style="border-bottom: 0">文章收藏</h3>
 
 HTML;
 $thread_collect_obj = collect_read_type($base_sql, $user_uid, "thread", "ORDER BY `" . $base_sql->table_collect . "`.`id` DESC LIMIT 0, 5");
@@ -51,7 +51,7 @@ if ($thread_collect_obj->num_rows > 0) {
     $html .= "</ul>\n";
     $html .= "<div style=\"margin-top: 5px; text-align:right\"><a href=\"thread/?" . $user_uid . "\">查看全部 ››</a></div>";
 } else {
-    $html .= "<div class=\"user_main_thread_empty\">还没有收藏过帖子</div>";
+    $html .= "<div class=\"user_main_thread_empty\">还没有收藏过文章</div>";
 }
 $html .= <<<HTML
 

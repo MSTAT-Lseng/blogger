@@ -34,7 +34,7 @@ HTML;
 @(require 'topic/user_topic_preview.php');
 $html .= <<<HTML
 
-<h3 class="forum_user_preview_thread" style="margin-bottom: 0">社区贴子</h3>
+<h3 class="forum_user_preview_thread" style="margin-bottom: 0">博客贴子</h3>
 
 HTML;
 @(require 'forum/user_thread_preview.php');

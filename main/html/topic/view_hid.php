@@ -42,7 +42,7 @@ if ($pre_browse->num_rows > 0) {
         $pre_browse_item = str_replace("0xtp,", "", $pre_browse_obj->item);
         $pre_browse_item = explode(",", $pre_browse_item);
         $pre_item_dark = "#f5f5f5";
-        $html .= "<h3>收录帖子 <small>（共 " . sizeof($pre_browse_item) . " 条）</small></h3>\n<div class=\"topic_item_panel\">\n<ul>\n";
+        $html .= "<h3>收录文章 <small>（共 " . sizeof($pre_browse_item) . " 条）</small></h3>\n<div class=\"topic_item_panel\">\n<ul>\n";
         foreach ($pre_browse_item as $value) {
             $pre_item_obj_title = $base_forum->getThreadContent($value)['title'];
             $pre_item_obj_cache = mt_rand(1, 10) + mt_rand(20, 1000) + mt_rand(1, 5000) + mt_rand(20, 10000);

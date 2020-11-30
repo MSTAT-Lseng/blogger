@@ -39,7 +39,7 @@ $html .= <<<HTML
 <div class="user_options_bar_frame">
 <ul>
 <li{$user_options_select_main}><a href="{$user_options_preview}">总览</a></li>
-<li{$user_options_select_thread}><a href="{$user_options_thread}">帖子</a></li>
+<li{$user_options_select_thread}><a href="{$user_options_thread}">文章</a></li>
 <li{$user_options_select_vbaike}><a href="{$user_options_vbaike}">微百科</a></li>
 <li{$user_options_select_topic}><a href="{$user_options_topic}">话题</a></li>
 <li{$user_options_select_talkgroup}><a href="{$user_options_talkgroup}">讨论组</a></li>

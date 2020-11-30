@@ -7,7 +7,7 @@ $html .= <<<HTML
 </div>
 </div>
 <div class="topic_preview_main">
-<h2>最新创建 <small class="x_create_link"><a href="create">/ 我也要创建</a></small></h2>
+<h2>最近创建 <small class="x_create_link"><a href="create">/ 我也要创建</a></small></h2>
 <div class="topic_preview_main_new_frame">
 
 HTML;

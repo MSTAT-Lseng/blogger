@@ -30,7 +30,7 @@ $html .= <<<HTML
 </div>
 <div class="topic_change_main">
 <div class="topic_change_main_navbar">
-<div class="x_left">帖子</div>
+<div class="x_left">文章</div>
 <div class="x_right">操作</div>
 <div class="clear"></div>
 </div>
