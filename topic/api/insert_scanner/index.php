@@ -17,12 +17,12 @@ if (isset($_POST['keyword'], $_POST['tid'])) {
         // 内容是否匹配
         $pre_info = $base_forum->getThreadContent($pre_tid, false);
         if (strpos($pre_info['content'], "#" . $pre_keyword . "#") === false) {
-            $info = array('code' => false, 'msg' => '添加失败，帖子内容中应含有“#' . $pre_keyword . '#”字符。');
+            $info = array('code' => false, 'msg' => '添加失败，文章内容中应含有“#' . $pre_keyword . '#”字符。');
         } else {
             $info = array('code' => true, 'msg' => htmlentities($pre_info['title'], ENT_QUOTES, 'utf-8'));
         }
     } else {
-        $info = array('code' => false, 'msg' => '未找到该TID对应的帖子');
+        $info = array('code' => false, 'msg' => '未找到该TID对应的文章');
     }
 } else {
     $info = array('code' => false, 'msg' => '传参出现错误');
