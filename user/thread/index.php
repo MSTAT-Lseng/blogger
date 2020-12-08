@@ -1,6 +1,6 @@
 <?php
 @(require '../../config.php');
-$page_title = '社区帖子 - ' . site_name_cn;
+$page_title = '博客文章 - ' . site_name_cn;
 $root_path = '../../';
 @(require '../../main/php/base.php');
 @(require '../../main/php/user.php');
