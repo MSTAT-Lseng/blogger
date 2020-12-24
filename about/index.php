@@ -11,4 +11,4 @@ $root_path = "../";
 @(require '../main/plugin/jBBCode/jBBCode/Parser.php');
 @(require '../main/php/bbcode.php');
 @(require '../main/html/about/main.php');
-$base->requireHtmlFrame($html, true, true);
+$base->requireHtmlFrame_V2($html, true, true);

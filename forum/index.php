@@ -1,6 +1,5 @@
 <?php
 @(require '../config.php');
-$page_title = site_name_cn . " 博客";
 $root_path = "../";
 @(require '../main/php/base.php');
 @(require '../main/php/user.php');
@@ -41,7 +40,7 @@ if (isset($_GET['tid'])) {
             @(require '../main/html/plugin/editor_extra_frame.php');
             @(require '../main/html/plugin/share_view.php');
             @(require '../main/html/forum/view_thread.php');
-            $base->requireHtmlFrame($html, true, true);
+            $base->requireHtmlFrame_V2($html, true, true);
         }
     } else {
         $html .= (new failedModule())->create('提示', '呜呜呜... 我们没有在数据库中找到该文章');
@@ -49,5 +48,5 @@ if (isset($_GET['tid'])) {
     }
 } else {
     @(require '../main/html/forum/thread_list.php');
-    $base->requireHtmlFrame($html, true, true);
+    $base->requireHtmlFrame_V2($html, true, true);
 }

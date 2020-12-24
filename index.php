@@ -36,4 +36,4 @@ if ($v_domain_checker) {
         header('location:' . forum_url);
     }
 }
-$base->requireHtmlFrame($html, $domain_checked, $domain_checked);
+$base->requireHtmlFrame_V2($html, $domain_checked, $domain_checked);

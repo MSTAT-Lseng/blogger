@@ -6,4 +6,4 @@ $root_path = "../";
 @(require '../main/php/user.php');
 @(require '../main/php/forum.php');
 require '../main/html/feedback.php';
-$base->requireHtmlFrame($html, true, true);
+$base->requireHtmlFrame_V2($html, true, true);

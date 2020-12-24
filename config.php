@@ -6,7 +6,7 @@ $v_error_reporting = false;
 $v_domain_checker = false;
 
 // name 定义
-define('site_name_cn', '萌新 Blogger');
+define('site_name_cn', '萌新的博客小屋');
 define('site_name_en', 'MX Blogger');
 
 // 变量定义
@@ -28,17 +28,17 @@ define('lottery_url', site_url . 'lottery/');
 define('visitors_uid', 2); // 访客账户 UID。
 define('allow_visitors_permission', true); // 是否允许访客账号发布信息
 define('allow_quickregister_permission', true); // 是否允许快速注册选项
-define('show_new_userregister', false); // 是否在预览最近动态显示新注册用户
 define('use_legacy_default', false); // 是否使用旧的默认首页（即预览页为首页）
 define('allow_admin_publish_only', true); // 仅允许管理员发布文章和创建话题订阅
+define('enabled_umeng_web', false); // 开启友盟网站统计
 
 // version 定义
-define('app_version_code', '105');
-define('app_version_name', 'v1.0.5');
+define('app_version_code', '106');
+define('app_version_name', 'v1.0.6');
 define('app_version_type', 'stable');
 
 // copyright 定义
-define('copyright', '© 2019-2020 MSTAT / 过气萌新 / Blogger-PROJECT, some rights reserved.');
+define('copyright', '© 2019-2021 MSTAT / 过气萌新 / Blogger-PROJECT, some rights reserved.');
 
 // 联系方式定义
 define('contact_qq', 'YOUR_QQ_NUMBER');
