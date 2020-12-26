@@ -1,29 +1,45 @@
 <?php
 $html .= <<<HTML
-<div class="about_frame">
-<div class="x_center">
-<img src="../main/img/logo-color.png" class="x_logo" title="萌新 Blogger LOGO">
+<div class="mdui-container page_container_light">
+<div style="text-align: center">
+<img src="../main/img/logo-color.png" class="x_logo" title="萌新 Blogger LOGO" width="250">
 </div>
-<h3>关于我</h3>
-<p>我叫过气萌新，坐标YOUR_PROVINCE，学生，业余开发。</p>
-<h3>关于 Project</h3>
+<div class="mdui-typo" style="padding-bottom: 15px">
+<h2>关于我</h2>
+<p>我是过气萌新（一般情况下各个平台都叫这个网名，小号叫过气小萌新），坐标YOUR_PROVINCE，学生。<a href="../forum/?tid=1">更多信息 ››</a></p>
+<h2>关于 Project</h2>
 <p>本博客使用的程序是由我在2019年6月发起的一个社区项目。于2020年1月完成第一版开发。</p>
-<h3>特别感谢</h3>
+<h2>特别感谢</h2>
 <p>我们使用了以下开源项目帮助我们完成开发：</p>
-<div class="x_include_project">
-<a href="https://github.com/PHPMailer/PHPMailer">
-<h4>PHPMailer</h4>
-<span>邮箱发件服务</span>
-</a>
 </div>
-<div class="x_include_project">
-<a href="http://jbbcode.com/">
-<h4>jBBCode</h4>
-<span>BBCode解析服务</span>
-</a>
-</div>
-<h3>程序更新记录</h3>
+<div class="mdui-chip"><span class="mdui-chip-title" mdui-tooltip="{content: '邮箱发件服务'}"><a href="https://github.com/PHPMailer/PHPMailer">PHPMailer</a></span></div>
+<div class="mdui-chip"><span class="mdui-chip-title" mdui-tooltip="{content: 'BBCode解析服务'}"><a href="http://jbbcode.com/">jBBCode</a></span></div>
+<div class="mdui-chip"><span class="mdui-chip-title" mdui-tooltip="{content: '基于MD设计的前端框架'}"><a href="https://www.mdui.org/">MDUI</a></span></div>
+<div class="mdui-typo">
+<h2>程序更新记录</h2>
 <ul style="color: #202020">
+<li><b>1.0.6</b> 2021年1月18日<br>
+1. 修复了 BBCode 渲染时的某些错误<br>
+2. 文章信息流中预览部分不再显示BBCode代码<br>
+3. 全新预览界面<br>
+4. 全新博客总览板块界面<br>
+5. 全新微百科总览板块界面<br>
+6. 其他优化<br><br></li>
+<li><b>1.0.5</b> 2020年12月22日<br>
+1. “主站”板块更名为“预览”板块。<br>
+2. “社区”板块更名为“博客”板块。<br>
+3. 网站逻辑进行调整，将“博客”板块调整为网站默认首页。<br>
+4. 删去了不必要的网站代码，优化网站代码逻辑。<br>
+5. 调整了文章详情页文章内容部分的行间距，使其更美观。<br>
+6. 预览板块最新动态显示的信息流进行调整。<br>
+7. 更改博客板块的概念解释。<br>
+8. 博客文章新增加“头图”功能，作为文章最显眼的图片标识。<br>
+9. 博客板块增加快速跳转栏（仅移动端可用）。<br>
+10. 博客板块可自定义标题和概念解释。<br>
+11. 博客板块文章信息流大幅度优化和更新UI。<br>
+12. 博客内容页排版调整。<br>
+13. 更新关于界面。<br>
+14. 其它功能更新和bug修复。<br><br></li>
 <li><b>1.0.4</b> 2020年11月22日<br>
 1. 帖子信息流排列错乱问题修复（1.0.3.1版本<br>
 2. 话题订阅遇到整十位数TID时解析错误（1.0.3.2版本）<br>
@@ -52,5 +68,10 @@ $html .= <<<HTML
 3. “微百科” 可让您自由创建条目和分享。 </li>
 </ul>
 </div>
+</div>
+<style>
+.mdui-typo h2 { margin-bottom: 5px }
+.mdui-chip a { color: #333 }
+</style>
 HTML
 ;

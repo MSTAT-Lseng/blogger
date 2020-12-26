@@ -99,6 +99,8 @@ for ($i = 1; $i <= 50; $i++) {
 .bbcode_iframe { width: 100%; max-width: 500px; height: 300px; border: 1px solid #ccc }
 .bbcode_center { text-align: center }
 .bbcode_right { text-align: right }
+.bbcode_width,.bbcode_width img { max-width: 100%!important }
+.bbcode_quote { margin: 0; padding: 10px 10px 10px 15px; border-left: 2px solid #ccc; color: #555 }
 
 .forum_view_box { margin: auto; padding: 20px; max-width: 65pc }
 .forum_view_art_title { width: 600px; border-radius: 5px }
@@ -119,7 +121,6 @@ for ($i = 1; $i <= 50; $i++) {
 
 .forum_content_right .x_thread audio,.forum_content_right .x_thread video { max-width: 100%!important }
 .forum_content_right .x_thread iframe { width: 100%; max-width: 500px }
-.forum_content_right .x_thread blockquote,.forum_reply_item .x_info .x_content blockquote { margin: 0; padding: 10px; padding-left: 15px; border-left: 2px solid #ccc; color: #555 }
 
 .forum_share_frame { width: 100%; text-align: right }
 

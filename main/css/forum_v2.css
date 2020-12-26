@@ -1,0 +1,105 @@
+.forum_banner { background: url('<?php echo site_url; ?>main/img/thread_list_banner_bg.png'); color: #fff; padding-bottom: 40px }
+.forum_list_card { display: inline-block; margin-right: 20px; margin-bottom: 20px; width: 390px; vertical-align: top }
+@media (max-width:450px) { .forum_list_card { margin-right: 0; width: 100% } }
+
+.forum_list_page_controller { width: 100%; text-align: right; margin-top: 15px }
+.forum_list_page_controller a,.forum_list_page_controller form { display: inline-block }
+.forum_list_page_controller form input { width: 2em; border: 1px solid #ccc; border-radius: 5px; color: #353535; text-align: center }
+.forum_list_page_controller span { color: #555 }
+
+.forum_view_art_title { width: 500px; border-radius: 5px }
+.forum_content_frame { padding-top: 20px; padding-bottom: 10px }
+.forum_content_userbox { min-height: 60px }
+.forum_content_left { position: absolute; z-index: 49; width: 45px }
+.forum_content_left img { width: 40px; height: 40px; border: 1px solid #ccc; border-radius: 999px }
+.forum_view_title { margin-top: 10px!important; margin-bottom: 10px!important }
+.forum_content_right { position: relative; z-index: 50; margin-left: 55px }
+.forum_content_right .x_username { margin: 0; font-size: 17px; font-weight: normal; color: #252525 }
+.forum_content_right .x_username .x_username_span { color: #757575; font-size: 9pt }
+.forum_content_right .x_info { color: #656565; margin-top: 6.5px; display: inline-block }
+@media (max-width: 640px) { .forum_view_art_title { width: 100% } }
+.forum_share_frame { text-align: right; margin-top: 15px }
+.forum_share_frame a { color: #454545!important }
+.forum_share_frame img { width: 1pc; height: 1pc }
+.forum_share_frame pre { display: block; margin-top: 10px }
+
+.base_share { display: inline-block; margin: 0 5px 0 0; width: 1pc; height: 1pc; background: url('<?php echo site_url; ?>main/img/base_share.png') no-repeat; text-indent: -9999px; cursor: pointer }
+.base_share_sina { background-position: 0 0 }
+.base_share_douban { background-position: 0 -1pc }
+.base_share_twitter { background-position: 0 -8pc }
+.base_share_qzone { background: url('<?php echo site_url; ?>main/img/share_qzone.gif') no-repeat }
+.base_share_qq,.base_share_qzone { display: inline-block; margin: 0 5px 0 0; width: 1pc; height: 1pc; text-indent: -9999px; cursor: pointer }
+.base_share_qq { background: url('<?php echo site_url; ?>main/img/share_qq.png') no-repeat }
+.base_share_text { color: #555 }
+.forum_reply_frame { padding-top: 15px; margin-bottom: 15px }
+
+.forum_reply_view textarea { margin-top: 5px; display: block; margin-bottom: 10px; padding: 7.5px; width: 95%; height: 125px; max-width: 500px; border: 1px solid #ccc; border-radius: 5px; box-shadow: inset 0 1px 3px rgba(0,0,0,.1); color: #353535 }
+.forum_reply_view textarea:focus { outline: 0; border: 1px solid #bbb }
+.forum_reply_view input[type=submit] { padding: 3px 15px; border: 1px solid #48a2c3; border-radius: 5px; background: #4eb1d4; color: #fff; font-weight: 700; font-size: 13px; cursor: pointer; -webkit-transition: none; -moz-transition: none; -o-transition: none; -webkit-appearance: none; -ms-transition: none }
+.forum_reply_view .x_bbcode { display: inline-block; margin-left: 5px }
+
+.editor_bold { background-position: 0 0 }
+.editor_italic { background-position: -60px 0 }
+.editor_underline { background-position: -140px 0 }
+.editor_strikethrough { background-position: -90pt 0 }
+.editor_emoji { background-position: -60px -20px }
+.editor_picture { background-position: -380px 0 }
+.editor_hr_bbcode { display: inline-block; margin: 0 5px; width: 1px; height: 15px; background: #ccc; color: #555; vertical-align: middle }
+.editor_link { background-position: -500px 0 }
+.editor_fontsize { background-position: -45pc 0 }
+.editor_quote { background-position: -220px 0 }
+.editor_mask { background-position: -25pc -20px }
+.editor_code { background-position: -360px -20px }
+.editor_video { background-position: -20pc -20px }
+.editor_music { background-position: -18px -40px }
+
+.editor_bbcode { display: inline-block; margin-bottom: 5px; width: 20px; height: 20px; background-image: url(<?php echo site_url; ?>main/img/editor_extra_panel.png); background-repeat: no-repeat; text-indent: -625pc }
+.editor_bbcode:hover { text-decoration: none }
+
+.editor_extra_select_frame { position: fixed; top: 0; left: 0; display: block; width: 100%; height: 100%; background: rgba(0,0,0,.31); cursor: pointer; z-index: 500 }
+.editor_extra_select_panel { position: absolute; top: 25%; left: 30%; display: block; padding: 15px; width: 40%; border: 1px solid #ccc; border-radius: 7.5px; background: #fff; box-shadow: 0 2px 5px #9e9e9e; cursor: auto }
+.editor_extra_select_panel h2 { margin: 0; margin-bottom: 10px; padding-bottom: 5px; border-bottom: 1px solid #bbb; color: #353535; font-weight: 700; font-size: 14px }
+@media (max-width:640px) { .editor_extra_select_panel { top: 11.25%; left: 7.5%; width: 80% } }
+@media (max-width:425px) { .editor_extra_select_panel { left: 6.25% } }
+.editor_extra_select_panel .x_picture { padding-left: 20px; color: #454545 }
+.editor_extra_select_panel .x_picture .x_lineheight { line-height: 2.25em }
+
+.editor_emoji_style { display: inline-block; margin: 5px; width: 30px; height: 30px; border: 1px solid hsla(0,0%,100%,0); background-repeat: no-repeat; text-indent: -9999px }
+.editor_emoji_style:hover { border: 1px solid #ccc }
+<?php
+for ($i = 1; $i <= 50; $i++) {
+    if ($i < 10) {
+        echo '.editor_emoji_style_0' . $i . ' { background-image: url(' . site_url . 'main/img/emoji/0' . $i . '.png) }
+';
+    } else {
+        echo '.editor_emoji_style_' . $i . ' { background-image: url(' . site_url . 'main/img/emoji/' . $i . '.png) }
+';
+    }
+}
+?>
+
+.editor_extra_select_frame .editor_extra_select_panel .x_music { display: inline-block!important; margin-top: 15px; width: 47.5%!important }
+.editor_extra_select_frame .editor_extra_select_panel .x_music_submit { display: inline-block; margin-left: 10px; padding: 5px 15px; border: 1px solid #48a2c3; border-radius: 5px; background: #4eb1d4; color: #fff; font-weight: 700; font-size: 13px; cursor: pointer; -webkit-transition: none; -moz-transition: none; -o-transition: none; -webkit-appearance: none; -ms-transition: none }
+.editor_extra_select_frame .editor_extra_select_panel .x_music_hint { display: block; margin-top: 10px; color: #656565 }
+@media (max-width:400px) { .editor_extra_select_frame .editor_extra_select_panel .x_music { width: 40%!important } }
+
+.editor_extra_select_frame .editor_extra_select_panel .x_center { margin: 15px 0; text-align: center }
+.editor_extra_select_frame .editor_extra_select_panel .x_center .x_media_icon { display: inline-block; margin-bottom: 15px; width: 75pt; height: 75pt; background-image: url(<?php echo site_url; ?>main/img/final_cut_pro.png); background-size: 100% 100%; text-indent: -9999px }
+.editor_extra_select_frame .editor_extra_select_panel .x_video { display: inline-block!important; margin-top: 15px; width: 47.5%!important }
+.editor_extra_select_frame .editor_extra_select_panel .x_video_submit { display: inline-block; margin-left: 10px; padding: 5px 15px; border: 1px solid #48a2c3; border-radius: 5px; background: #4eb1d4; color: #fff; font-weight: 700; font-size: 13px; cursor: pointer; -webkit-transition: none; -moz-transition: none; -o-transition: none; -webkit-appearance: none; -ms-transition: none }
+.editor_extra_select_frame .editor_extra_select_panel .x_video_hint { display: block; margin-top: 10px; margin-top: 15px; color: #656565 }
+.forum_reply_view { padding-top: 15px }
+.forum_reply_empty { color: #656565 }
+
+.bbcode_mask { background: #555; color: #555 }
+.forum_thread_viewer img { max-width: 100% }
+.forum_thread_viewer a { vertical-align: bottom }
+.bbcode_center { text-align: center }
+.bbcode_right { text-align: right }
+.bbcode_width { max-width: 100% }
+.bbcode_width img { max-width: 100% }
+.forum_thread_viewer audio { max-width: 100% }
+.bbcode_iframe { width: 100%; max-width: 500px; height: 300px; border: 1px solid #ccc }
+
+.forum_2reply_frame { margin-left: 15px; border-left: 3.5px solid #e5e5e5; padding: 15px; padding-right: 0 }
+.forum_reply_content a { vertical-align: bottom }

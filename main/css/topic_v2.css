@@ -1,0 +1,17 @@
+.topic_preview_banner { background-image: url("<?php echo site_url; ?>main/img/topic_banner_bg.png"); color: #252525; padding-bottom: 40px }
+.topic_preview_type { margin-top: 10px }
+.topic_preview_type img { margin-right: 10px; margin-bottom: 10px; width: 275px; border: 1px solid #ccc; border-radius: 5px }
+.topic_preview_main_new_frame { overflow-x: auto; white-space: nowrap }
+.topic_preview_main_new { display: inline-block; overflow-y: hidden; width: 145px; height: 205px; vertical-align: top; white-space: normal; margin-top: 15px }
+.topic_preview_main_new img { width: 90pt; height: 10pc; border: 1px solid #ccc; border-radius: 5px }
+.topic_preview_main_new h3 { font-weight: normal; margin-top: 10px; font-size: 16px; color: #353535 }
+
+.topic_preview_main_recommend { margin-top: 10px; min-height: 85px; margin-bottom: 35px }
+.topic_preview_main_recommend a:hover { text-decoration: none }
+.topic_preview_main_recommend .x_avatar { position: absolute }
+.topic_preview_main_recommend .x_avatar img { width: 60px; height: 5pc; border: 1px solid #ccc; border-radius: 5px }
+.topic_preview_main_recommend .x_title { margin-left: 5pc }
+.topic_preview_main_recommend .x_title h3 { margin: 0; font-weight: 700; font-size: 22px; font-weight: normal }
+.topic_preview_main_recommend .x_title h3:hover { text-decoration: underline }
+.topic_preview_main_recommend .x_title span { color: #555; font-size: 14px; display: inline-block; margin-top: 5px }
+.topic_preview_main_recommend .x_title .x_recommend_block { display: inline-block; margin-top: 5px; padding: 5px 10px; border: 1px solid #81d4fa; border-radius: 3.5px; background: #e1f5fe; color: #2196f3 }
