@@ -1,62 +1,46 @@
 <?php
 $html .= <<<HTML
-<div class="mainfocus">
-<div class="mainfocus_left">
-<h2>百科条目</h2>
-<div class="mainfocus_bigitem_box">
-<div class="float"></div>
-
+<div class="mdui-container page_container">
+<h1>百科条目</h1>
 HTML;
 $mainfocus_vbaike_sql = $sql->query("SELECT * FROM `{$base_sql->table_mainfocus}` WHERE type='vbaike'");
 if ($mainfocus_vbaike_sql->num_rows > 0) {
+    $html .= '<div>';
     while ($a = $mainfocus_vbaike_sql->fetch_assoc()) {
-        $html .= '<div class="mainfocus_bigitem">
+        $html .= '<div class="mdui-card main_focus_item">
 <a href="' . htmlentities($a['link'], ENT_QUOTES, 'utf-8') . '">
-<img src="' . htmlentities($a['img'], ENT_QUOTES, 'utf-8') . '">
-' . htmlentities($a['title'], ENT_QUOTES, 'utf-8') . '
+<div class="mdui-card-media"><img src="' . htmlentities($a['img'], ENT_QUOTES, 'utf-8') . '"/>
+<div class="mdui-card-media-covered"><div class="mdui-card-primary">
+<div>' . htmlentities($a['title'], ENT_QUOTES, 'utf-8') . '</div></div></div></div>
 </a>
-</div>
-';
+</div>';
     }
+    $html .= '</div>';
 }
 $html .= <<<HTML
-<div class="clear"></div>
-</div>
-<h2 class="mainfocus_title_margin">话题订阅</h2>
-<div class="mainfocus_bigitem_box"></div>
-<div class="float"></div>
+<h1 class="mainfocus_title_margin">话题订阅</h2>
 
 HTML;
 $mainfocus_topic_sql = $sql->query("SELECT * FROM `{$base_sql->table_mainfocus}` WHERE type='topic'");
 if ($mainfocus_topic_sql->num_rows > 0) {
+    $html .= '<div>';
     while ($a = $mainfocus_topic_sql->fetch_assoc()) {
-        $html .= '<div class="mainfocus_bigitem">
+        $html .= '<div class="mdui-card main_focus_item">
 <a href="' . htmlentities($a['link'], ENT_QUOTES, 'utf-8') . '">
-<img src="' . htmlentities($a['img'], ENT_QUOTES, 'utf-8') . '">
-' . htmlentities($a['title'], ENT_QUOTES, 'utf-8') . '
+<div class="mdui-card-media"><img src="' . htmlentities($a['img'], ENT_QUOTES, 'utf-8') . '"/>
+<div class="mdui-card-media-covered"><div class="mdui-card-primary">
+<div>' . htmlentities($a['title'], ENT_QUOTES, 'utf-8') . '</div></div></div></div>
 </a>
-</div>
-';
+</div>';
     }
+    $html .= '</div>';
 }
 $html .= <<<HTML
-<div class="clear"></div>
-<div>
-<a href="./doc/"><img src="main/img/document/banner.png" class="main_doc_index" title="网站说明书"></a>
-</div>
-</div>
-<div class="mainfocus_right">
 
-HTML;
-$html .= <<<HTML
-
-<h3 class="mainfocus_title_margin">最近动态</h3>
+<h1>最新动态</h1>
 
 HTML;
 @(require 'forum/main_new_thread.php');
-if (show_new_userregister) {
-    @(require 'main_new_user.php');
-}
 if ($base_user->islogin()) {
     $user_uid = $base_user->get_loginuid();
 } else {
@@ -72,30 +56,6 @@ if ($user_uid != "0") {
     $user_tgroup_url = $collect_url;
 }
 $html .= <<<HTML
-<table class="mainfocus_user_shortcut">
-<tr>
-<td>
-<a href="{$user_home_url}">
-<img src="main/img/my_home.png"><br>
-<span>个人主页</span>
-</a>
-</td>
-<td>
-<a href="{$collect_url}">
-<img src="main/img/collect_star.png"><br>
-<span>我的收藏</span>
-</a>
-</td>
-<td>
-<a href="{$user_tgroup_url}">
-<img src="main/img/main_tgroup.png"><br>
-<span>我的讨论组</span>
-</a>
-</td>
-</tr>
-</table>
 </div>
-</div>
-<div class="clear"></div>
 HTML
 ;

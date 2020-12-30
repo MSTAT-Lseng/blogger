@@ -20,7 +20,6 @@
 <?php if ($c) { require 'footer.php'; } ?>
 </div>
 <script type="text/javascript" src="<?php echo site_url; ?>main/?type=js"></script>
-<!-- 请在网站正式运营中取消统计注释 -->
-<!-- <div style="display: none"><script type="text/javascript" src="https://v1.cnzz.com/z_stat.php?id=1279138661&web_id=1279138661"></script></div> -->
+<?php if (enabled_umeng_web) { echo '<div style="display: none"><script type="text/javascript" src="https://v1.cnzz.com/z_stat.php?id=1279138661&web_id=1279138661"></script></div>'; } ?>
 </body>
 </html>

@@ -20,22 +20,26 @@ $html .= <<<HTML
 <script type="text/javascript">
 document.title = "{$page_title_tab}";
 </script>
-<div class="forum_view_box">
+<div class="mdui-container page_container_light">
+<div class="mdui-typo">
 {$pre_art_image_htmldata}
 <h2 class="forum_view_title">{$pre_title}</h2>
+<hr>
+</div>
+<style>@media (max-width: 640px) { .page_container_light { padding-top: 0 } }</style>
 <div class="forum_content_frame">
 <div class="forum_content_userbox">
 <div class="forum_content_left">
 <img src="{$x_local_thread_useravatar}" title="用户头像">
 </div>
 <div class="forum_content_right">
-<h3 class="x_username"><a href="../user/?{$pre_uid}">{$x_local_thread_username}</a> <span class="x_username_span"> - UID：{$pre_uid}</span></h3>
+<h3 class="x_username"><a href="../user/?{$pre_uid}">{$x_local_thread_username}</a></h3>
 <span class="x_info">{$pre_ctime} 发表 {$x_local_thread_rankspan}</span>
 </div>
 </div>
-<div class="x_thread">
-{$pre_content_html}
 </div>
+<div class="forum_thread_viewer mdui-typo">
+{$pre_content_html}
 </div>
 <div class="forum_share_frame">
 
@@ -43,13 +47,16 @@ HTML;
 $html .= buildShareView(site_url . 'data/?module=thread&id=' . $pre_tid);
 $html .= <<<HTML
 
-<pre></pre>
+<p style="margin-top: 5px">
 <img src="../main/img/forum_collect.png" title="加收藏"> <a href="collect?tid={$pre_tid}">加收藏</a>
 <img src="../main/img/forum_reedit.png" title="编辑"> <a href="change?tid={$pre_tid}">编辑</a>
 <img src="../main/img/forum_delete.png" title="删除文章"> <a href="delete?tid={$pre_tid}">删除文章</a>
 <img src="../main/img/forum_complaint.png" title="举报"> <a href="complaint?tid={$pre_tid}">举报</a>
+</p>
 </div>
 <div class="forum_reply_frame">
+</div>
+<b style="font-size: 18px; display: inline-block; padding-bottom:10px">回复</b><br>
 
 HTML;
 $reply_obj = $base_sql->queryWhereData($base_sql->table_forum_reply, "`tid`='" . addslashes($pre_tid) . "'");
@@ -81,14 +88,19 @@ if ($reply_obj->num_rows > 0) {
         if ($local_rid == "0") {
             $html .= <<<HTML
 
-<div id="f_reply_{$local_id}" class="forum_reply_item"{$local_first_reply}>
-<div class="x_avatar">
-<img src="{$local_avatar}">
+<div style="margin-bottom: 25px">
+<div class="forum_viewer_comment_body mdui-card forum_reply_tag" id="f_reply_{$local_id}_content">
+<ul class="mdui-list" id="f_reply_{$local_id}">
+<li class="mdui-list-item mdui-ripple">
+<div class="mdui-list-item-avatar"><a href="../user/?{$local_uid}"><img src="{$local_avatar}"></a></div>
+<div class="mdui-list-item-content">
+<div class="mdui-list-item-title"><a href="../user/?{$local_uid}">{$local_name}</a> <small>/ <a href="javascript:fs_2reply_editor('{$local_id}', '{$pre_tid}');" style="color: #555">回复</a></small></div>
+<div class="mdui-list-item-text mdui-list-item-one-line"><span class="mdui-text-color-theme-text">发表于 {$local_date}</span></div>
 </div>
-<div class="x_info">
-<a href="../user/?{$local_uid}" class="x_title">{$local_name}</a> / <a href="javascript:fs_2reply_editor('f_reply_{$local_id}', '{$local_id}', '{$pre_tid}', false);">回复</a>
-<span class="x_date">{$local_date}</span>
-<div class="x_content">
+</li>
+<li class="mdui-divider-inset mdui-m-y-0"></li>
+</ul>
+<div class="mdui-card-content mdui-typo forum_reply_content">
 {$local_content}
 </div>
 </div>
@@ -103,7 +115,7 @@ HTML;
 <script type="text/javascript">
 \$(function() {
 fs_2reply_shower(
-"f_reply_{$local_rid}", "{$local_id}", "{$local_avatar}",
+"f_reply_{$local_rid}_content", "{$local_id}", "{$local_avatar}",
 "{$local_uid}", "{$local_name}", "{$local_rid}", "{$pre_tid}", "{$local_date}",
 "{$local_content}"
 );
@@ -118,7 +130,6 @@ HTML;
 $html .= <<<HTML
 
 <script type="text/javascript">\$(function(){fs_reply_highlight(\$("body")[0]);});</script>
-</div>
 <div>
 <form action="./reply/" method="post" class="forum_reply_view">
 <input type="hidden" name="tid" value="{$pre_tid}">
