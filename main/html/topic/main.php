@@ -1,17 +1,19 @@
 <?php
 $html .= <<<HTML
 <div class="topic_preview_banner">
-<div>
-<h2>欢迎来到话题订阅</h2>
+<div class="mdui-container page_container">
+<h1>欢迎来到话题订阅</h1>
 <span>选择一个您感兴趣的话题订阅，然后浏览或收藏它</span>
 </div>
 </div>
-<div class="topic_preview_main">
-<h2>最近创建 <small class="x_create_link"><a href="create">/ 我也要创建</a></small></h2>
+<div class="mdui-container mdui-typo">
+<h2>最近创建</h2>
+</div>
+<div class="mdui-container">
 <div class="topic_preview_main_new_frame">
 
 HTML;
-$new_topic_obj = $base_sql->queryData($base_sql->table_topic, "ORDER BY `" . $base_sql->table_topic . "`.`id` DESC LIMIT 0,6");
+$new_topic_obj = $base_sql->queryData($base_sql->table_topic, "ORDER BY `" . $base_sql->table_topic . "`.`id` DESC LIMIT 0,11");
 if ($new_topic_obj->num_rows > 0) {
     while ($a = $new_topic_obj->fetch_assoc()) {
         $pre_new_id = $a['id'];
@@ -32,7 +34,9 @@ HTML;
 $html .= <<<HTML
 
 </div>
+<div class="mdui-typo">
 <h2>编辑推荐</h2>
+</div>
 
 HTML;
 $recommend_obj = $base_sql->queryWhereData($base_sql->table_mainfocus, "`type`='topic_recommend'")->fetch_object();
@@ -61,7 +65,10 @@ HTML;
 }
 $html .= <<<HTML
 
+<div class="mdui-typo">
 <h2>分类浏览</h2>
+</div>
+
 <div class="topic_preview_type">
 <a href="?type=1"><img src="../main/img/topic/item_1.png" title="技术交流"></a>
 <a href="?type=2"><img src="../main/img/topic/item_2.png" title="影视新番"></a>
@@ -73,6 +80,15 @@ $html .= <<<HTML
 <a href="?type=8"><img src="../main/img/topic/item_8.png" title="创意手工"></a>
 <a href="?type=0"><img src="../main/img/topic/item_9.png" title="其它类型"></a>
 </div>
+
+HTML;
+if ($base_user->islogin()) {
+    $html .= <<<HTML
+<div class="mdui-typo" style="padding-top: 25px">
+<a href="create">创建新话题订阅</a>
 </div>
-HTML
-;
+
+HTML;
+}
+$html .= '</div>
+';
