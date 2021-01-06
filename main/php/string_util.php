@@ -36,6 +36,19 @@ class stringUtil
             }
         }
     }
+    // del_bbcode_format：将BBCode代码转换到普通纯文本格式，$value：未经转换的原始字符串
+    public function del_bbcode_format($value = '')
+    {
+        $count = (int) substr_count($value, '[');
+        for ($i = 0; $i < $count; $i++) {
+            $start = strpos($value, '[');
+            //开始位置
+            $end = strpos($value, ']', $start + 1);
+            // 结束位置
+            $value = substr($value, 0, $start) . substr($value, $end + 1, strlen($value));
+        }
+        return $value;
+    }
 }
 $str_util = new stringUtil();
 // 程序变量：stringUtil类封装体

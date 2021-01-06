@@ -42,6 +42,15 @@ class baseApp
         $this->pagehtml = $a;
         @(require $this->rootpath . 'main/html/html_frame.php');
     }
+    // requireHtmlFrame_V2：获取新版输出HTML框架函数
+    // 参数 a：body主体内容，
+    // b：是否包含头部，
+    // c：是否包含底部
+    public function requireHtmlFrame_V2($a, $b = true, $c = true)
+    {
+        $this->pagehtml = $a;
+        @(require $this->rootpath . 'main/html/html_frame_v2.php');
+    }
     // getHtmlCopyright：获得HTML格式的网站版权
     public function getHtmlCopyright()
     {

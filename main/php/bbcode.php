@@ -38,10 +38,10 @@ function ForumBBCodeParser($value = '')
     $parser_builder = new JBBCode\CodeDefinitionBuilder('music', '<audio src="{param}" controls="controls">无法播放音频。</audio>');
     $parser_object->addCodeDefinition($parser_builder->build());
     // 网易云音乐转换
-    $parser_builder = new JBBCode\CodeDefinitionBuilder('yuncun', '<iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=86 src="https://music.163.com/outchain/player?type=2&id={param}&auto=1&height=66"></iframe>');
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('yuncun', '<iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=300 height=86 src="https://music.163.com/outchain/player?type=2&id={param}&auto=1&height=66"></iframe>');
     $parser_object->addCodeDefinition($parser_builder->build());
     // iframe转换
-    $parser_builder = new JBBCode\CodeDefinitionBuilder('iframe', '<iframe src="' . site_url . 'addon/iframe_runner.php?u={param}" class="bbcode_iframe">无法运行该iframe</iframe>');
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('iframe', '<iframe src="{param}" class="bbcode_iframe">无法运行该iframe</iframe>');
     $parser_object->addCodeDefinition($parser_builder->build());
     // 居中转换
     $parser_builder = new JBBCode\CodeDefinitionBuilder('center', '<div class="bbcode_center">{param}</div>');
@@ -50,11 +50,15 @@ function ForumBBCodeParser($value = '')
     $parser_builder = new JBBCode\CodeDefinitionBuilder('right', '<div class="bbcode_right">{param}</div>');
     $parser_object->addCodeDefinition($parser_builder->build());
     // 引用转换
-    $parser_builder = new JBBCode\CodeDefinitionBuilder('quote', '<blockquote>{param}</blockquote>');
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('quote', '<blockquote class="bbcode_quote">{param}</blockquote>');
     $parser_object->addCodeDefinition($parser_builder->build());
     // 内容宽度转换
-    $parser_builder = new JBBCode\CodeDefinitionBuilder('width', '<div style="max-width: 100%; width: {option}px">{param}</div>');
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('width', '<div class="bbcode_width" style="width: {option}px">{param}</div>');
     $parser_builder->setUseOption(true);
+    $parser_object->addCodeDefinition($parser_builder->build());
+    // code转换
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('code', '<code>{param}</code>');
+    $parser_builder->setParseContent(false);
     $parser_object->addCodeDefinition($parser_builder->build());
     // 纯文本转换
     $parser_builder = new JBBCode\CodeDefinitionBuilder('pre', '<pre>{param}</pre>');
@@ -85,6 +89,10 @@ function ForumReplyBBCodeParser($value = '')
     $parser_object->addCodeDefinition($parser_builder->build());
     // 引用转换
     $parser_builder = new JBBCode\CodeDefinitionBuilder('quote', '<blockquote>{param}</blockquote>');
+    $parser_object->addCodeDefinition($parser_builder->build());
+    // code转换
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('code', '<code>{param}</code>');
+    $parser_builder->setParseContent(false);
     $parser_object->addCodeDefinition($parser_builder->build());
     // 纯文本转换
     $parser_builder = new JBBCode\CodeDefinitionBuilder('pre', '<pre>{param}</pre>');
