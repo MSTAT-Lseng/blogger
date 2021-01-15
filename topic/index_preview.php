@@ -11,5 +11,5 @@ if (isset($_GET['type'])) {
     }
 } else {
     @(require '../main/html/topic/main.php');
-    $base->requireHtmlFrame($html, true, true);
+    $base->requireHtmlFrame_V2($html, true, true);
 }

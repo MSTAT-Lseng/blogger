@@ -34,7 +34,7 @@ if (isset($_GET['hid'])) {
         } else {
             @(require '../main/html/plugin/share_view.php');
             @(require '../main/html/topic/view_hid.php');
-            $base->requireHtmlFrame($html, true, true);
+            $base->requireHtmlFrame_V2($html, true, true);
         }
     } else {
         $html .= (new failedModule())->create('提示', '呜呜呜... 我们没有在数据库中找到该话题订阅');
