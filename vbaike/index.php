@@ -45,5 +45,5 @@ if (isset($_GET['bid'])) {
     }
 } else {
     @(require '../main/html/vbaike/main.php');
-    $base->requireHtmlFrame($html, true, true);
+    $base->requireHtmlFrame_V2($html, true, true);
 }
