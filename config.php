@@ -33,8 +33,8 @@ define('allow_admin_publish_only', true); // 仅允许管理员发布文章和�
 define('enabled_umeng_web', false); // 开启友盟网站统计
 
 // version 定义
-define('app_version_code', '106');
-define('app_version_name', 'v1.0.6');
+define('app_version_code', '107');
+define('app_version_name', 'v1.0.7');
 define('app_version_type', 'stable');
 
 // copyright 定义
