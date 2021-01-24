@@ -18,6 +18,9 @@ $html .= <<<HTML
 <div class="mdui-typo">
 <h2>程序更新记录</h2>
 <ul style="color: #202020">
+<li><b>1.0.7</b> 2021年2月14日<br>
+1. 修复了部分 Bug<br>
+2. 优化了浏览体验<br><br></li>
 <li><b>1.0.6</b> 2021年1月18日<br>
 1. 修复了 BBCode 渲染时的某些错误<br>
 2. 文章信息流中预览部分不再显示BBCode代码<br>
