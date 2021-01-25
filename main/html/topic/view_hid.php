@@ -1,6 +1,7 @@
 <?php
 $pre_type_format = $base_topic->formatType($pre_type);
 $html .= <<<HTML
+<div class="mdui-container" style="margin-top: 25px">
 <div class="topic_info_frame">
 <div class="x_left">
 <img src="{$pre_avatar}">
