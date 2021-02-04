@@ -65,5 +65,6 @@ $html .= <<<HTML
 </div>
 <div class="clear"></div>
 </div>
+</div>
 HTML
 ;
