@@ -8,7 +8,8 @@
 6. debug-tools/php-info 下存放的是PHP探针，可用于PHP调试
 7. 请修改服务器最大文件上传大小为 50MB，PHP 运行最大上传文件为 100MB
 
-8. 请取消 main/html/html_frame.php 下的统计注释
+8. 如需要开启网站统计请在 config.php 中将 enabled_umeng_web 设置为 true
+9. 请设置网站 404 页面
 
 ===== 更新日志 =====
 v1.0.1 (101-stable)
