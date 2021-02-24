@@ -16,7 +16,8 @@ $html .= <<<HTML
 &nbsp;&nbsp;
 <a href="https://gitee.com/chulisheng/bgm_downloader/attach_files/619131/download/1.0.1%201-Payload.ipa" class="mdui-btn mdui-btn-raised mdui-ripple mdui-color-theme-accent">iOS 下载</a>
 <br><br>
-<a href="http://b.example.com/forum/?tid=13">iOS 平台安装教程</a>
+<a href="http://b.example.com/forum/?tid=13">iOS 平台安装教程</a><br>
+<b>提示：iOS 平台提供 1.0.1+1 版本，新版本暂停发布，<a href="http://b.example.com/forum/?tid=22">查看公告</a>。</b>
 </div>
 <h3>屏幕截图</h3>
 <img src="https://s3.ax1x.com/2021/02/06/yYIovj.png" width="300">&nbsp;&nbsp;
