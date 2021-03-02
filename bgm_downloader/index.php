@@ -20,11 +20,11 @@ $html .= <<<HTML
 <b>提示：iOS 平台提供 1.0.1+1 版本，新版本暂停发布，<a href="http://b.example.com/forum/?tid=22">查看公告</a>。</b>
 </div>
 <h3>屏幕截图</h3>
-<img src="https://s3.ax1x.com/2021/02/06/yYIovj.png" width="300">&nbsp;&nbsp;
-<img src="https://s3.ax1x.com/2021/02/06/yYIHrn.png" width="300">&nbsp;&nbsp;
-<img src="https://s3.ax1x.com/2021/02/06/yYI7Ks.png" width="300">&nbsp;&nbsp;
-<img src="https://s3.ax1x.com/2021/02/06/yYI58g.png" width="300">&nbsp;&nbsp;
-<img src="https://s3.ax1x.com/2021/02/06/yYII2Q.png" width="300" />
+<img src="https://wx1.sinaimg.cn/large/006BZCh2ly1gojn1fjscjj30u01hcn7e.jpg" width="300" referrerPolicy="no-referrer">&nbsp;&nbsp;
+<img src="https://wx1.sinaimg.cn/large/006BZCh2ly1gojn1fsrmyj30u01hc12f.jpg" width="300" referrerPolicy="no-referrer">&nbsp;&nbsp;
+<img src="https://wx1.sinaimg.cn/large/006BZCh2ly1gojn1g2i0ij30u01hck6w.jpg" width="300" referrerPolicy="no-referrer">&nbsp;&nbsp;
+<img src="https://wx1.sinaimg.cn/large/006BZCh2ly1gojn1gurn2j30u01hcq6f.jpg" width="300" referrerPolicy="no-referrer">&nbsp;&nbsp;
+<img src="https://wx1.sinaimg.cn/large/006BZCh2ly1gojn1gnv7sj30u01hch2c.jpg" width="300" referrerPolicy="no-referrer" />
 <style>
 .center { text-align: center }
 .logoBoxShadow { border-radius: 7.5px; box-shadow: 0 2px 10px #bbb }
