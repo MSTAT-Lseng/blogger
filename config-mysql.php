@@ -59,6 +59,7 @@ if ($can_config) {
     $sql->query("INSERT INTO `$base_sql->table_mainfocus`( `type`, `title`, `img`, `link`, `ctime`, `id` ) VALUES( 'topic_recommend', '未设定', '../main/img/topic_default.png', '#', CURRENT_TIMESTAMP, NULL )");
     configVersion102($sql, $base_sql);
     configVersion105($sql, $base_sql);
+    configVersion108($sql, $base_sql);
     echo "<small>初次配置数据库动作已经执行。</small>";
   } else {
     $echo_update_hint = "<small>从版本 " . $config_version . " 升级至版本 105 所需的数据表配置成功。</small>";
