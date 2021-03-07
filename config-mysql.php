@@ -62,10 +62,11 @@ if ($can_config) {
     configVersion108($sql, $base_sql);
     echo "<small>初次配置数据库动作已经执行。</small>";
   } else {
-    $echo_update_hint = "<small>从版本 " . $config_version . " 升级至版本 105 所需的数据表配置成功。</small>";
+    $echo_update_hint = "<small>从版本 " . $config_version . " 升级至版本 108 所需的数据表配置成功。</small>";
     if ($config_version > 100 && $config_version < 102) {
       configVersion102($sql, $base_sql);
       configVersion105($sql, $base_sql);
+      configVersion108($sql, $base_sql);
       echo $echo_update_hint;
     } else if ($config_version >= 102 && $config_version < 105) {
       configVersion105($sql, $base_sql);
