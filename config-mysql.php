@@ -70,6 +70,10 @@ if ($can_config) {
       echo $echo_update_hint;
     } else if ($config_version >= 102 && $config_version < 105) {
       configVersion105($sql, $base_sql);
+      configVersion108($sql, $base_sql);
+      echo $echo_update_hint;
+    } else if ($config_version >= 105 && $config_version < 108) {
+      configVersion108($sql, $base_sql);
       echo $echo_update_hint;
     }
   }
@@ -90,4 +94,11 @@ function configVersion105($sql, $base_sql)
     // 配置了 1.0.5 版本所需要的数据库升级
     // 配置博客文章头图表
     $sql->query("ALTER TABLE `{$base_sql->table_forum}` ADD `image` TINYTEXT NOT NULL AFTER `locked`;");
+}
+
+function configVersion108($sql, $base_sql)
+{
+  // 配置了 1.0.8 版本所需要的数据库升级
+  // 配置了 “番剧下载” 用户统计插件
+  $sql->query("CREATE TABLE `blogger`.`bgmdown_stat` ( `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT '统计ID' , `device` TEXT NOT NULL COMMENT '设备ID' , `platform` TEXT NOT NULL COMMENT '设备平台' , `appver` TEXT NOT NULL COMMENT '应用版本' , `userip` TEXT NOT NULL COMMENT '用户IP地址' , `ctime` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP , PRIMARY KEY (`id`)) ENGINE = InnoDB COMMENT = '“番剧下载”用户统计';");
 }
