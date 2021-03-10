@@ -18,6 +18,10 @@ $html .= <<<HTML
 <div class="mdui-typo">
 <h2>程序更新记录</h2>
 <ul style="color: #202020">
+<li><b>1.0.8</b> 2021年3月22日<br>
+1. 优化部分页面<br>
+2. 编辑增加新功能<br>
+3. 修复了部分 Bug<br><br></li>
 <li><b>1.0.7</b> 2021年2月14日<br>
 1. 修复了部分 Bug<br>
 2. 优化了浏览体验<br><br></li>
