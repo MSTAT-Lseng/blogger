@@ -12,7 +12,7 @@ if ($pre_rank == "1") {
     }
 }
 if ($pre_art_image != '') {
-    $pre_art_image_htmldata = '<img src="' . $pre_art_image . '" alt="文章头图" class="forum_view_art_title">';
+    $pre_art_image_htmldata = '<img src="' . $pre_art_image . '" alt="文章图片" class="forum_view_art_title">';
 }
 $pre_content_html = ForumBBCodeParser($pre_content);
 $page_title_tab = addslashes(html_entity_decode($pre_title, ENT_QUOTES));

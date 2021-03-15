@@ -60,6 +60,11 @@ function ForumBBCodeParser($value = '')
     $parser_builder = new JBBCode\CodeDefinitionBuilder('code', '<code>{param}</code>');
     $parser_builder->setParseContent(false);
     $parser_object->addCodeDefinition($parser_builder->build());
+    // imgext 转换
+    // imgext 包含了添加 referrerPolicy="no-referrer" 的 img 标签，用于解决图片防盗链问题
+    $parser_builder = new JBBCode\CodeDefinitionBuilder('imgext', '<img src="{param}" referrerPolicy="no-referrer">');
+    $parser_builder->setParseContent(false);
+    $parser_object->addCodeDefinition($parser_builder->build());
     // 纯文本转换
     $parser_builder = new JBBCode\CodeDefinitionBuilder('pre', '<pre>{param}</pre>');
     $parser_builder->setParseContent(false);
