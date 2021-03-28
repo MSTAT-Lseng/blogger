@@ -11,8 +11,8 @@ $html .= <<<HTML
 <h2 style="margin-top: 15px">番剧下载</h2>
 <hr>
 <p>“番剧下载”是一个获取动画资源的App，通过本App可搜索到正在放映&已完结动画作品的资源链接。</p>
-<p><b>最新正式版：</b> 1.0.2+1<br><b>发布时间：</b> 2021年3月14日</p>
-<a href="https://gitee.com/chulisheng/bgm_downloader/attach_files/635069/download/1.0.2%201-app-release.apk" class="mdui-btn mdui-btn-raised mdui-ripple mdui-color-theme-accent">Android 下载</a>
+<p><b>最新正式版：</b> 1.0.3+1<br><b>发布时间：</b> 2021年4月5日</p>
+<a href="https://gitee.com/chulisheng/bgm_downloader/attach_files/657372/download/1.0.3%201-app-release.apk" class="mdui-btn mdui-btn-raised mdui-ripple mdui-color-theme-accent">Android 下载</a>
 &nbsp;&nbsp;
 <a href="https://gitee.com/chulisheng/bgm_downloader/attach_files/619131/download/1.0.1%201-Payload.ipa" class="mdui-btn mdui-btn-raised mdui-ripple mdui-color-theme-accent">iOS 下载</a>
 <br><br>
