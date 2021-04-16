@@ -1,9 +1,0 @@
-.loginview { padding: 15px; width: 250px; border: 1px solid #d3d3d3; border-radius: 5px; background: #fdfdfd; box-shadow: 0 0 5px rgba(0,0,0,.2) }
-.loginview h3 { margin: 0; color: #00b0f0; font-size: 13px }
-.loginview_frame { margin-top: 10px; padding: 10px; border: 1px solid #ddd; border-radius: 5px }
-.loginview_frame label { color: grey; cursor: text }
-.loginview_br { margin: 8.5px 0; height: 1px; background: #ddd }
-.loginview input { border: 0; background: #fdfdfd }
-.loginview input:focus { outline: 0 }
-.loginview_action { margin-top: 10px; text-align: right }
-.loginview input[type=submit] { margin-left: 15px; padding: 7.5px 25px; border-radius: 5px; background: #00bfff; color: #fff; cursor: pointer }
